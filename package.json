@@ -1,0 +1,26 @@
+{
+  "name": "a-perfect-world",
+  "version": "1.0.0",
+  "description": "A browser game about perfection and what it costs",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test",
+    "lint": "eslint src --ext ts"
+  },
+  "dependencies": {
+    "pixi.js": "^8.3.0",
+    "tone": "^15.0.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.45.0",
+    "@types/node": "^20.14.0",
+    "typescript": "^5.5.0",
+    "vite": "^5.3.0",
+    "vitest": "^2.0.0"
+  }
+}

@@ -1,0 +1,1118 @@
+﻿src/core/eventBus.ts(127,16): error TS1345: An expression of type 'void' cannot be tested for truthiness.
+src/core/eventBus.ts(127,16): error TS1345: An expression of type 'void' cannot be tested for truthiness.
+src/core/eventBus.ts(127,16): error TS1345: An expression of type 'void' cannot be tested for truthiness.
+src/core/eventBus.ts(240,41): error TS2693: 'unknown' only refers to a type, but is being used as a value here.
+src/core/gameLoop.ts(40,5): error TS2554: Expected 2 arguments, but got 1.
+src/core/gameLoop.ts(47,5): error TS2554: Expected 2 arguments, but got 1.
+src/core/save.ts(79,28): error TS2554: Expected 3 arguments, but got 2.
+src/main.ts(186,23): error TS2323: Cannot redeclare exported variable 'initGame'.
+src/main.ts(201,9): error TS2339: Property 'init' does not exist on type 'InputManager'.
+src/main.ts(298,3): error TS18047: 'sceneManager' is possibly 'null'.
+src/main.ts(299,3): error TS18047: 'sceneManager' is possibly 'null'.
+src/main.ts(300,3): error TS18047: 'sceneManager' is possibly 'null'.
+src/main.ts(301,3): error TS18047: 'sceneManager' is possibly 'null'.
+src/main.ts(302,3): error TS18047: 'sceneManager' is possibly 'null'.
+src/main.ts(303,3): error TS18047: 'sceneManager' is possibly 'null'.
+src/main.ts(304,3): error TS18047: 'sceneManager' is possibly 'null'.
+src/main.ts(305,3): error TS18047: 'sceneManager' is possibly 'null'.
+src/main.ts(306,3): error TS18047: 'sceneManager' is possibly 'null'.
+src/main.ts(307,3): error TS18047: 'sceneManager' is possibly 'null'.
+src/main.ts(308,3): error TS18047: 'sceneManager' is possibly 'null'.
+src/main.ts(309,3): error TS18047: 'sceneManager' is possibly 'null'.
+src/main.ts(333,9): error TS18047: 'gameState.sceneManager' is possibly 'null'.
+src/main.ts(359,27): error TS18047: 'gameState.renderer' is possibly 'null'.
+src/main.ts(379,11): error TS18047: 'gameState.sceneManager' is possibly 'null'.
+src/main.ts(380,36): error TS2304: Cannot find name 'AUTOSAVE_SLOT'.
+src/main.ts(396,28): error TS2339: Property 'seed' does not exist on type 'RNG'.
+src/main.ts(398,10): error TS18047: 'state.renderer' is possibly 'null'.
+src/main.ts(398,32): error TS2339: Property 'x' does not exist on type 'Camera'.
+src/main.ts(399,10): error TS18047: 'state.renderer' is possibly 'null'.
+src/main.ts(399,32): error TS2339: Property 'y' does not exist on type 'Camera'.
+src/main.ts(400,13): error TS18047: 'state.renderer' is possibly 'null'.
+src/main.ts(400,35): error TS2339: Property 'zoom' does not exist on type 'Camera'.
+src/main.ts(401,17): error TS18047: 'state.renderer' is possibly 'null'.
+src/main.ts(401,39): error TS2339: Property 'rotation' does not exist on type 'Camera'.
+src/main.ts(422,15): error TS2576: Property 'deserialize' does not exist on type 'RNG'. Did you mean to access the static member 'RNG.deserialize' instead?
+src/main.ts(436,5): error TS18047: 'state.renderer' is possibly 'null'.
+src/main.ts(437,5): error TS18047: 'state.renderer' is possibly 'null'.
+src/main.ts(438,5): error TS18047: 'state.renderer' is possibly 'null'.
+src/main.ts(438,27): error TS2339: Property 'rotation' does not exist on type 'Camera'.
+src/main.ts(453,3): error TS18047: 'gameState.sceneManager' is possibly 'null'.
+src/main.ts(454,3): error TS2554: Expected 2 arguments, but got 1.
+src/main.ts(464,3): error TS18047: 'gameState.sceneManager' is possibly 'null'.
+src/main.ts(465,3): error TS2554: Expected 2 arguments, but got 1.
+src/main.ts(473,3): error TS18047: 'gameState.sceneManager' is possibly 'null'.
+src/main.ts(476,7): error TS18047: 'gameState.sceneManager' is possibly 'null'.
+src/main.ts(477,5): error TS18047: 'gameState.renderer' is possibly 'null'.
+src/main.ts(479,7): error TS2554: Expected 1 arguments, but got 3.
+src/main.ts(522,5): error TS18047: 'state.renderer' is possibly 'null'.
+src/main.ts(528,3): error TS18047: 'gameState.sceneManager' is possibly 'null'.
+src/main.ts(561,25): error TS2531: Object is possibly 'null'.
+src/main.ts(567,10): error TS2323: Cannot redeclare exported variable 'initGame'.
+src/main.ts(567,10): error TS2484: Export declaration conflicts with exported declaration of 'initGame'.
+src/render/renderer.ts(207,10): error TS2564: Property 'app' has no initializer and is not definitely assigned in the constructor.
+src/render/renderer.ts(215,38): error TS2344: Type 'Shader' does not satisfy the constraint 'Geometry'.
+  Type 'Shader' is missing the following properties from type 'Geometry': _gpuData, autoGarbageCollect, _gcLastUsed, topology, and 20 more.
+src/render/renderer.ts(223,49): error TS2554: Expected 0-1 arguments, but got 2.
+src/render/renderer.ts(239,7): error TS2820: Type '"webgl2"' is not assignable to type 'RendererPreference | RendererPreference[] | undefined'. Did you mean '"webgl"'?
+src/render/renderer.ts(291,7): error TS2353: Object literal may only specify known properties, and 'vertex' does not exist in type 'FilterWithShader'.
+src/render/renderer.ts(298,7): error TS2353: Object literal may only specify known properties, and 'vertex' does not exist in type 'FilterWithShader'.
+src/render/renderer.ts(313,8): error TS2339: Property 'addAttribute' does not exist on type 'void'.
+src/render/renderer.ts(317,7): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(options: ShaderWithResources): Shader', gave the following error.
+    Object literal may only specify known properties, and 'vertex' does not exist in type 'ShaderWithResources'.
+  Overload 2 of 2, '(options: ShaderWithGroups): Shader', gave the following error.
+    Object literal may only specify known properties, and 'vertex' does not exist in type 'ShaderWithGroups'.
+src/render/renderer.ts(322,5): error TS2322: Type 'Mesh<any, Shader>' is not assignable to type 'Mesh<Shader, TextureShader>'.
+  Property 'texture' is missing in type 'Shader' but required in type 'TextureShader'.
+src/render/renderer.ts(340,28): error TS2339: Property 'uniforms' does not exist on type 'Filter'.
+src/render/renderer.ts(359,46): error TS2694: Namespace '"C:/Users/elija/A_PERFECT_WORLD/node_modules/pixi.js/lib/index.legacy"' has no exported member 'DisplayObject'.
+src/render/renderer.ts(368,51): error TS2694: Namespace '"C:/Users/elija/A_PERFECT_WORLD/node_modules/pixi.js/lib/index.legacy"' has no exported member 'DisplayObject'.
+src/render/renderer.ts(408,65): error TS2339: Property 'uniforms' does not exist on type 'Filter'.
+src/render/renderer.ts(409,62): error TS2339: Property 'uniforms' does not exist on type 'Filter'.
+src/render/renderer.ts(410,67): error TS2339: Property 'uniforms' does not exist on type 'Filter'.
+src/render/renderer.ts(411,61): error TS2339: Property 'uniforms' does not exist on type 'Filter'.
+src/render/renderer.ts(412,65): error TS2339: Property 'uniforms' does not exist on type 'Filter'.
+src/render/renderer.ts(424,33): error TS2345: Argument of type '{ exposure: number; gamma: number; saturation: number; tint: number[]; vignette: number; } | { exposure: number; gamma: number; saturation: number; tint: number[]; vignette: number; } | { exposure: number; gamma: number; saturation: number; tint: number[]; vignette: number; } | { ...; } | { ...; }' is not assignable to parameter of type 'Partial<{ exposure: number; gamma: number; saturation: number; tint: [number, number, number]; vignette: number; }>'.
+  Type '{ exposure: number; gamma: number; saturation: number; tint: number[]; vignette: number; }' is not assignable to type 'Partial<{ exposure: number; gamma: number; saturation: number; tint: [number, number, number]; vignette: number; }>'.
+    Types of property 'tint' are incompatible.
+      Type 'number[]' is not assignable to type '[number, number, number]'.
+        Target requires 3 element(s) but source may have fewer.
+src/render/renderer.ts(435,26): error TS2339: Property 'uniforms' does not exist on type 'Filter'.
+src/render/renderer.ts(436,26): error TS2339: Property 'uniforms' does not exist on type 'Filter'.
+src/render/renderer.ts(437,26): error TS2339: Property 'uniforms' does not exist on type 'Filter'.
+src/render/renderer.ts(438,26): error TS2339: Property 'uniforms' does not exist on type 'Filter'.
+src/render/renderer.ts(443,30): error TS2339: Property 'uniforms' does not exist on type 'Filter'.
+src/render/renderer.ts(446,52): error TS2339: Property 'uniforms' does not exist on type 'Shader'.
+src/render/renderer.ts(471,19): error TS2339: Property 'transform' does not exist on type 'LayerContainer'.
+src/render/renderer.ts(472,19): error TS2339: Property 'transform' does not exist on type 'LayerContainer'.
+src/render/renderer.ts(473,19): error TS2339: Property 'transform' does not exist on type 'LayerContainer'.
+src/render/renderer.ts(473,50): error TS2339: Property 'rotation' does not exist on type '{ x: number; y: number; scale: number; }'.
+src/render/renderer.ts(480,13): error TS2339: Property 'transform' does not exist on type 'LayerContainer'.
+src/render/renderer.ts(481,13): error TS2339: Property 'transform' does not exist on type 'LayerContainer'.
+src/render/renderer.ts(510,46): error TS2322: Type 'RenderTexture | null' is not assignable to type 'RenderSurface | undefined'.
+  Type 'null' is not assignable to type 'RenderSurface | undefined'.
+src/render/renderer.ts(528,9): error TS2322: Type 'null' is not assignable to type 'RenderSurface | undefined'.
+src/render/renderer.ts(535,9): error TS2322: Type 'null' is not assignable to type 'RenderSurface | undefined'.
+src/render/renderer.ts(540,52): error TS2322: Type 'null' is not assignable to type 'RenderSurface | undefined'.
+src/render/renderer.ts(555,61): error TS2353: Object literal may only specify known properties, and 'baseTexture' does not exist in type 'BaseDestroyOptions & ContextDestroyOptions & TextureDestroyOptions & TextDestroyOptions'.
+src/scenes/abilities.ts(6,20): error TS2305: Module '"../core/eventBus.ts"' has no exported member 'Unsubscribe'.
+src/scenes/abilities.ts(102,51): error TS2339: Property 'resonance' does not exist on type 'SignatureMechanicState'.
+src/scenes/abilities.ts(128,8): error TS2304: Cannot find name 'abilitiesContainer'.
+src/scenes/abilities.ts(134,3): error TS2304: Cannot find name 'abilitiesContainer'.
+src/scenes/abilities.ts(168,8): error TS2304: Cannot find name 'abilitiesContainer'.
+src/scenes/abilities.ts(174,3): error TS2304: Cannot find name 'abilitiesContainer'.
+src/scenes/abilities.ts(177,3): error TS2304: Cannot find name 'tabs'.
+src/scenes/abilities.ts(177,17): error TS7006: Parameter 'tab' implicitly has an 'any' type.
+src/scenes/abilities.ts(177,22): error TS7006: Parameter 'index' implicitly has an 'any' type.
+src/scenes/abilities.ts(182,30): error TS2304: Cannot find name 'currentTab'.
+src/scenes/abilities.ts(201,7): error TS2304: Cannot find name 'currentTab'.
+src/scenes/abilities.ts(202,7): error TS2304: Cannot find name 'selectedSkill'.
+src/scenes/abilities.ts(211,8): error TS2304: Cannot find name 'abilitiesContainer'.
+src/scenes/abilities.ts(212,24): error TS2304: Cannot find name 'abilitiesContainer'.
+src/scenes/abilities.ts(215,3): error TS2304: Cannot find name 'tabs'.
+src/scenes/abilities.ts(215,17): error TS7006: Parameter 'tab' implicitly has an 'any' type.
+src/scenes/abilities.ts(215,22): error TS7006: Parameter 'index' implicitly has an 'any' type.
+src/scenes/abilities.ts(218,30): error TS2304: Cannot find name 'currentTab'.
+src/scenes/abilities.ts(234,8): error TS2304: Cannot find name 'abilitiesContainer'.
+src/scenes/abilities.ts(236,20): error TS2304: Cannot find name 'abilitiesContainer'.
+src/scenes/abilities.ts(237,17): error TS2304: Cannot find name 'abilitiesContainer'.
+src/scenes/abilities.ts(243,3): error TS2304: Cannot find name 'abilitiesContainer'.
+src/scenes/abilities.ts(245,11): error TS2304: Cannot find name 'currentTab'.
+src/scenes/abilities.ts(263,43): error TS2339: Property 'unravel' does not exist on type 'SignatureMechanicState'.
+src/scenes/abilities.ts(413,43): error TS2339: Property 'reweave' does not exist on type 'SignatureMechanicState'.
+src/scenes/abilities.ts(618,42): error TS2339: Property 'threadSkills' does not exist on type 'SignatureMechanicState'.
+src/scenes/abilities.ts(636,46): error TS2339: Property 'skillProgress' does not exist on type 'SignatureMechanicState'.
+src/scenes/abilities.ts(726,45): error TS2339: Property 'resonance' does not exist on type 'SignatureMechanicState'.
+src/scenes/abilities.ts(948,3): error TS2304: Cannot find name 'currentTab'.
+src/scenes/abilities.ts(948,17): error TS2304: Cannot find name 'currentTab'.
+src/scenes/abilities.ts(948,34): error TS2304: Cannot find name 'tabs'.
+src/scenes/abilities.ts(948,49): error TS2304: Cannot find name 'tabs'.
+src/scenes/abilities.ts(949,3): error TS2304: Cannot find name 'selectedSkill'.
+src/scenes/abilities.ts(956,3): error TS2304: Cannot find name 'currentTab'.
+src/scenes/abilities.ts(956,17): error TS2304: Cannot find name 'currentTab'.
+src/scenes/abilities.ts(956,35): error TS2304: Cannot find name 'tabs'.
+src/scenes/abilities.ts(957,3): error TS2304: Cannot find name 'selectedSkill'.
+src/scenes/abilities.ts(964,7): error TS2304: Cannot find name 'currentTab'.
+src/scenes/abilities.ts(965,53): error TS2339: Property 'threadSkills' does not exist on type 'SignatureMechanicState'.
+src/scenes/abilities.ts(966,9): error TS2304: Cannot find name 'selectedSkill'.
+src/scenes/abilities.ts(967,7): error TS2304: Cannot find name 'selectedSkill'.
+src/scenes/abilities.ts(975,7): error TS2304: Cannot find name 'currentTab'.
+src/scenes/abilities.ts(977,9): error TS2304: Cannot find name 'selectedSkill'.
+src/scenes/abilities.ts(978,7): error TS2304: Cannot find name 'selectedSkill'.
+src/scenes/abilities.ts(986,7): error TS2304: Cannot find name 'currentTab'.
+src/scenes/abilities.ts(989,14): error TS2304: Cannot find name 'currentTab'.
+src/scenes/abilities.ts(989,34): error TS2304: Cannot find name 'selectedSkill'.
+src/scenes/abilities.ts(991,50): error TS2304: Cannot find name 'selectedSkill'.
+src/scenes/abilities.ts(1001,3): error TS2304: Cannot find name 'unravelMode'.
+src/scenes/abilities.ts(1002,3): error TS2554: Expected 2 arguments, but got 1.
+src/scenes/abilities.ts(1006,3): error TS2304: Cannot find name 'unravelMode'.
+src/scenes/abilities.ts(1007,3): error TS2554: Expected 2 arguments, but got 1.
+src/scenes/boot.ts(120,31): error TS2339: Property 'env' does not exist on type 'ImportMeta'.
+src/scenes/boot.ts(160,25): error TS2304: Cannot find name 'steps'.
+src/scenes/boot.ts(160,39): error TS7006: Parameter 'sum' implicitly has an 'any' type.
+src/scenes/boot.ts(160,44): error TS7006: Parameter 's' implicitly has an 'any' type.
+src/scenes/boot.ts(164,11): error TS2304: Cannot find name 'currentStepIndex'.
+src/scenes/boot.ts(164,31): error TS2552: Cannot find name 'steps'. Did you mean 'step'?
+src/scenes/boot.ts(173,20): error TS2552: Cannot find name 'steps'. Did you mean 'step'?
+src/scenes/boot.ts(173,26): error TS2304: Cannot find name 'currentStepIndex'.
+src/scenes/boot.ts(174,7): error TS2304: Cannot find name 'currentStep'.
+src/scenes/boot.ts(195,11): error TS2304: Cannot find name 'currentStepIndex'.
+src/scenes/boot.ts(206,21): error TS18047: 'renderer' is possibly 'null'.
+src/scenes/boot.ts(207,20): error TS18047: 'renderer' is possibly 'null'.
+src/scenes/boot.ts(213,24): error TS18047: 'renderer' is possibly 'null'.
+src/scenes/credits.ts(6,20): error TS2305: Module '"../core/eventBus.ts"' has no exported member 'Unsubscribe'.
+src/scenes/credits.ts(27,5): error TS2353: Object literal may only specify known properties, and 'inputUnsubscribers' does not exist in type 'Scene'.
+src/scenes/credits.ts(96,17): error TS2304: Cannot find name 'endingId_'.
+src/scenes/credits.ts(100,8): error TS2304: Cannot find name 'creditsContainer'.
+src/scenes/credits.ts(105,17): error TS18047: 'renderer' is possibly 'null'.
+src/scenes/credits.ts(105,44): error TS18047: 'renderer' is possibly 'null'.
+src/scenes/credits.ts(107,3): error TS2304: Cannot find name 'creditsContainer'.
+src/scenes/credits.ts(111,22): error TS18047: 'renderer' is possibly 'null'.
+src/scenes/credits.ts(113,3): error TS2304: Cannot find name 'creditsContainer'.
+src/scenes/credits.ts(116,22): error TS18047: 'renderer' is possibly 'null'.
+src/scenes/credits.ts(116,56): error TS18047: 'renderer' is possibly 'null'.
+src/scenes/credits.ts(118,3): error TS2304: Cannot find name 'creditsContainer'.
+src/scenes/credits.ts(121,27): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(options?: CanvasTextOptions | undefined): Text', gave the following error.
+    Object literal may only specify known properties, and 'alpha' does not exist in type 'TextStyle | TextStyleOptions'.
+  Overload 2 of 2, '(text?: TextString | undefined, options?: Partial<TextStyle> | undefined): Text', gave the following error.
+    Object literal may only specify known properties, and 'text' does not exist in type '{ toString: () => string; }'.
+src/scenes/credits.ts(126,14): error TS18047: 'renderer' is possibly 'null'.
+src/scenes/credits.ts(127,14): error TS18047: 'renderer' is possibly 'null'.
+src/scenes/credits.ts(128,3): error TS2304: Cannot find name 'creditsContainer'.
+src/scenes/credits.ts(141,18): error TS2304: Cannot find name 'endingId_'.
+src/scenes/credits.ts(207,23): error TS2304: Cannot find name 'endingId_'.
+src/scenes/credits.ts(244,14): error TS2304: Cannot find name 'endingId_'.
+src/scenes/credits.ts(256,7): error TS2304: Cannot find name 'endingId_'.
+src/scenes/credits.ts(258,29): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(options?: CanvasTextOptions | undefined): Text', gave the following error.
+    Object literal may only specify known properties, and 'alpha' does not exist in type 'TextStyle | TextStyleOptions'.
+  Overload 2 of 2, '(text?: TextString | undefined, options?: Partial<TextStyle> | undefined): Text', gave the following error.
+    Object literal may only specify known properties, and 'text' does not exist in type '{ toString: () => string; }'.
+src/scenes/credits.ts(292,11): error TS2304: Cannot find name 'endingId_'.
+src/scenes/credits.ts(359,8): error TS2304: Cannot find name 'creditsContainer'.
+src/scenes/credits.ts(359,29): error TS2304: Cannot find name 'creditsContent'.
+src/scenes/credits.ts(366,12): error TS2304: Cannot find name 'creditsContainer'.
+src/scenes/credits.ts(367,12): error TS2304: Cannot find name 'creditsContainer'.
+src/scenes/credits.ts(370,3): error TS2304: Cannot find name 'creditsContainer'.
+src/scenes/credits.ts(379,9): error TS2304: Cannot find name 'showReturnHint'.
+src/scenes/credits.ts(385,3): error TS2304: Cannot find name 'scene'.
+src/scenes/credits.ts(386,3): error TS2304: Cannot find name 'scene'.
+src/scenes/credits.ts(387,3): error TS2304: Cannot find name 'scene'.
+src/scenes/credits.ts(388,3): error TS2304: Cannot find name 'scene'.
+src/scenes/credits.ts(389,3): error TS2304: Cannot find name 'scene'.
+src/scenes/credits.ts(393,3): error TS2304: Cannot find name 'scene'.
+src/scenes/credits.ts(393,36): error TS7006: Parameter 'unsub' implicitly has an 'any' type.
+src/scenes/credits.ts(394,3): error TS2304: Cannot find name 'scene'.
+src/scenes/credits.ts(398,7): error TS2304: Cannot find name 'showReturnHint'.
+src/scenes/credits.ts(402,5): error TS2304: Cannot find name 'scrollSpeed'.
+src/scenes/credits.ts(407,7): error TS2304: Cannot find name 'showReturnHint'.
+src/scenes/credits.ts(410,5): error TS2304: Cannot find name 'scrollSpeed'.
+src/scenes/credits.ts(415,7): error TS2304: Cannot find name 'isScrolling'.
+src/scenes/credits.ts(415,20): error TS2304: Cannot find name 'scrollSpeed'.
+src/scenes/credits.ts(415,43): error TS2304: Cannot find name 'scrollSpeed'.
+src/scenes/credits.ts(419,7): error TS2304: Cannot find name 'isScrolling'.
+src/scenes/credits.ts(419,20): error TS2304: Cannot find name 'scrollSpeed'.
+src/scenes/credits.ts(419,43): error TS2304: Cannot find name 'scrollSpeed'.
+src/scenes/credits.ts(423,3): error TS2304: Cannot find name 'isScrolling'.
+src/scenes/credits.ts(424,3): error TS2304: Cannot find name 'showReturnHint'.
+src/scenes/credits.ts(428,7): error TS2304: Cannot find name 'endingId_'.
+src/scenes/credits.ts(430,15): error TS2339: Property 'settings' does not exist on type 'GameState'.
+src/scenes/credits.ts(432,40): error TS2339: Property 'meta' does not exist on type 'GameState'.
+src/scenes/dialogue.ts(34,5): error TS2353: Object literal may only specify known properties, and 'inputUnsubscribers' does not exist in type 'Scene'.
+src/scenes/dialogue.ts(44,9): error TS2554: Expected 2 arguments, but got 1.
+src/scenes/dialogue.ts(50,9): error TS2554: Expected 2 arguments, but got 1.
+src/scenes/dialogue.ts(76,22): error TS2339: Property 'alpha' does not exist on type 'never'.
+src/scenes/dialogue.ts(99,17): error TS18047: 'renderer' is possibly 'null'.
+src/scenes/dialogue.ts(100,18): error TS18047: 'renderer' is possibly 'null'.
+src/scenes/dialogue.ts(118,3): error TS2304: Cannot find name 'portraitObject'.
+src/scenes/dialogue.ts(119,3): error TS2304: Cannot find name 'portraitObject'.
+src/scenes/dialogue.ts(120,3): error TS2304: Cannot find name 'portraitObject'.
+src/scenes/dialogue.ts(121,3): error TS2304: Cannot find name 'portraitObject'.
+src/scenes/dialogue.ts(122,22): error TS2304: Cannot find name 'portraitObject'.
+src/scenes/dialogue.ts(125,16): error TS2304: Cannot find name 'portraitObject'.
+src/scenes/dialogue.ts(128,3): error TS2304: Cannot find name 'nameObject'.
+src/scenes/dialogue.ts(137,3): error TS2304: Cannot find name 'nameObject'.
+src/scenes/dialogue.ts(138,3): error TS2304: Cannot find name 'nameObject'.
+src/scenes/dialogue.ts(139,3): error TS2304: Cannot find name 'nameObject'.
+src/scenes/dialogue.ts(140,22): error TS2304: Cannot find name 'nameObject'.
+src/scenes/dialogue.ts(152,16): error TS2304: Cannot find name 'nameObject'.
+src/scenes/dialogue.ts(153,16): error TS2304: Cannot find name 'nameObject'.
+src/scenes/dialogue.ts(158,3): error TS2304: Cannot find name 'textObject'.
+src/scenes/dialogue.ts(169,3): error TS2304: Cannot find name 'textObject'.
+src/scenes/dialogue.ts(169,18): error TS2304: Cannot find name 'nameObject'.
+src/scenes/dialogue.ts(170,3): error TS2304: Cannot find name 'textObject'.
+src/scenes/dialogue.ts(171,3): error TS2304: Cannot find name 'textObject'.
+src/scenes/dialogue.ts(172,22): error TS2304: Cannot find name 'textObject'.
+src/scenes/dialogue.ts(175,3): error TS2304: Cannot find name 'choiceContainer'.
+src/scenes/dialogue.ts(176,3): error TS2304: Cannot find name 'choiceContainer'.
+src/scenes/dialogue.ts(177,3): error TS2304: Cannot find name 'choiceContainer'.
+src/scenes/dialogue.ts(177,23): error TS2304: Cannot find name 'nameObject'.
+src/scenes/dialogue.ts(178,3): error TS2304: Cannot find name 'choiceContainer'.
+src/scenes/dialogue.ts(178,23): error TS2304: Cannot find name 'textObject'.
+src/scenes/dialogue.ts(179,22): error TS2304: Cannot find name 'choiceContainer'.
+src/scenes/dialogue.ts(182,3): error TS2304: Cannot find name 'continueHint'.
+src/scenes/dialogue.ts(190,3): error TS2304: Cannot find name 'continueHint'.
+src/scenes/dialogue.ts(191,3): error TS2304: Cannot find name 'continueHint'.
+src/scenes/dialogue.ts(192,3): error TS2304: Cannot find name 'continueHint'.
+src/scenes/dialogue.ts(193,3): error TS2304: Cannot find name 'continueHint'.
+src/scenes/dialogue.ts(194,3): error TS2304: Cannot find name 'continueHint'.
+src/scenes/dialogue.ts(195,22): error TS2304: Cannot find name 'continueHint'.
+src/scenes/dialogue.ts(334,24): error TS2554: Expected 2 arguments, but got 1.
+src/scenes/dialogue.ts(383,24): error TS2554: Expected 2 arguments, but got 1.
+src/scenes/dialogue.ts(424,8): error TS2304: Cannot find name 'textObject'.
+src/scenes/dialogue.ts(424,23): error TS2304: Cannot find name 'choiceContainer'.
+src/scenes/dialogue.ts(424,43): error TS2304: Cannot find name 'continueHint'.
+src/scenes/dialogue.ts(426,3): error TS2304: Cannot find name 'currentNode'.
+src/scenes/dialogue.ts(427,3): error TS2304: Cannot find name 'textIndex'.
+src/scenes/dialogue.ts(428,3): error TS2304: Cannot find name 'isTyping'.
+src/scenes/dialogue.ts(429,3): error TS2304: Cannot find name 'lastTypeTime'.
+src/scenes/dialogue.ts(432,3): error TS2304: Cannot find name 'choiceContainer'.
+src/scenes/dialogue.ts(435,3): error TS2304: Cannot find name 'continueHint'.
+src/scenes/dialogue.ts(449,8): error TS2304: Cannot find name 'textObject'.
+src/scenes/dialogue.ts(449,23): error TS2304: Cannot find name 'currentNode'.
+src/scenes/dialogue.ts(451,20): error TS2304: Cannot find name 'currentNode'.
+src/scenes/dialogue.ts(452,7): error TS2304: Cannot find name 'textIndex'.
+src/scenes/dialogue.ts(453,5): error TS2304: Cannot find name 'textObject'.
+src/scenes/dialogue.ts(453,45): error TS2304: Cannot find name 'textIndex'.
+src/scenes/dialogue.ts(454,5): error TS2304: Cannot find name 'textIndex'.
+src/scenes/dialogue.ts(456,5): error TS2304: Cannot find name 'isTyping'.
+src/scenes/dialogue.ts(462,8): error TS2304: Cannot find name 'currentNode'.
+src/scenes/dialogue.ts(462,24): error TS2304: Cannot find name 'choiceContainer'.
+src/scenes/dialogue.ts(462,44): error TS2304: Cannot find name 'continueHint'.
+src/scenes/dialogue.ts(464,7): error TS2304: Cannot find name 'currentNode'.
+src/scenes/dialogue.ts(466,19): error TS2304: Cannot find name 'currentNode'.
+src/scenes/dialogue.ts(469,5): error TS2304: Cannot find name 'continueHint'.
+src/scenes/dialogue.ts(470,5): error TS2304: Cannot find name 'continueHint'.
+src/scenes/dialogue.ts(475,8): error TS2304: Cannot find name 'choiceContainer'.
+src/scenes/dialogue.ts(478,3): error TS2304: Cannot find name 'choiceIndex'.
+src/scenes/dialogue.ts(492,5): error TS2304: Cannot find name 'choiceContainer'.
+src/scenes/dialogue.ts(505,5): error TS2304: Cannot find name 'choiceContainer'.
+src/scenes/dialogue.ts(512,5): error TS2304: Cannot find name 'choiceContainer'.
+src/scenes/dialogue.ts(515,7): error TS2304: Cannot find name 'choiceIndex'.
+src/scenes/dialogue.ts(527,8): error TS2304: Cannot find name 'choiceContainer'.
+src/scenes/dialogue.ts(527,28): error TS2304: Cannot find name 'currentNode'.
+src/scenes/dialogue.ts(529,24): error TS2304: Cannot find name 'currentNode'.
+src/scenes/dialogue.ts(529,51): error TS7006: Parameter 'c' implicitly has an 'any' type.
+src/scenes/dialogue.ts(531,25): error TS7006: Parameter 'choice' implicitly has an 'any' type.
+src/scenes/dialogue.ts(531,33): error TS7006: Parameter 'index' implicitly has an 'any' type.
+src/scenes/dialogue.ts(532,16): error TS2304: Cannot find name 'choiceContainer'.
+src/scenes/dialogue.ts(533,18): error TS2304: Cannot find name 'choiceContainer'.
+src/scenes/dialogue.ts(534,23): error TS2304: Cannot find name 'choiceContainer'.
+src/scenes/dialogue.ts(536,19): error TS2304: Cannot find name 'choiceIndex'.
+src/scenes/dialogue.ts(557,8): error TS2304: Cannot find name 'currentDialogue'.
+src/scenes/dialogue.ts(559,20): error TS2304: Cannot find name 'currentDialogue'.
+src/scenes/dialogue.ts(563,9): error TS2304: Cannot find name 'currentNode'.
+src/scenes/dialogue.ts(563,29): error TS2304: Cannot find name 'currentNode'.
+src/scenes/dialogue.ts(564,5): error TS2554: Expected 2 arguments, but got 1.
+src/scenes/dialogue.ts(598,11): error TS2339: Property 'flags' does not exist on type 'GameState'.
+src/scenes/dialogue.ts(608,3): error TS2304: Cannot find name 'scene'.
+src/scenes/dialogue.ts(617,3): error TS2304: Cannot find name 'scene'.
+src/scenes/dialogue.ts(617,36): error TS7006: Parameter 'unsub' implicitly has an 'any' type.
+src/scenes/dialogue.ts(618,3): error TS2304: Cannot find name 'scene'.
+src/scenes/dialogue.ts(622,7): error TS2304: Cannot find name 'isTyping'.
+src/scenes/dialogue.ts(624,9): error TS2304: Cannot find name 'textObject'.
+src/scenes/dialogue.ts(624,23): error TS2304: Cannot find name 'currentNode'.
+src/scenes/dialogue.ts(625,7): error TS2304: Cannot find name 'textObject'.
+src/scenes/dialogue.ts(625,25): error TS2304: Cannot find name 'currentNode'.
+src/scenes/dialogue.ts(626,7): error TS2304: Cannot find name 'isTyping'.
+src/scenes/dialogue.ts(632,7): error TS2304: Cannot find name 'currentNode'.
+src/scenes/dialogue.ts(633,26): error TS2304: Cannot find name 'currentNode'.
+src/scenes/dialogue.ts(633,53): error TS7006: Parameter 'c' implicitly has an 'any' type.
+src/scenes/dialogue.ts(634,22): error TS2304: Cannot find name 'choiceIndex'.
+src/scenes/dialogue.ts(635,33): error TS2304: Cannot find name 'choiceIndex'.
+src/scenes/dialogue.ts(639,9): error TS2304: Cannot find name 'currentNode'.
+src/scenes/dialogue.ts(639,29): error TS2304: Cannot find name 'currentNode'.
+src/scenes/dialogue.ts(640,5): error TS2554: Expected 2 arguments, but got 1.
+src/scenes/dialogue.ts(646,7): error TS2304: Cannot find name 'currentNode'.
+src/scenes/dialogue.ts(647,26): error TS2304: Cannot find name 'currentNode'.
+src/scenes/dialogue.ts(647,53): error TS7006: Parameter 'c' implicitly has an 'any' type.
+src/scenes/dialogue.ts(648,5): error TS2304: Cannot find name 'choiceIndex'.
+src/scenes/dialogue.ts(648,20): error TS2304: Cannot find name 'choiceIndex'.
+src/scenes/dialogue.ts(655,7): error TS2304: Cannot find name 'currentNode'.
+src/scenes/dialogue.ts(656,26): error TS2304: Cannot find name 'currentNode'.
+src/scenes/dialogue.ts(656,53): error TS7006: Parameter 'c' implicitly has an 'any' type.
+src/scenes/dialogue.ts(657,5): error TS2304: Cannot find name 'choiceIndex'.
+src/scenes/dialogue.ts(657,20): error TS2304: Cannot find name 'choiceIndex'.
+src/scenes/dialogue.ts(664,7): error TS2304: Cannot find name 'isTyping'.
+src/scenes/dialogue.ts(666,9): error TS2304: Cannot find name 'textObject'.
+src/scenes/dialogue.ts(666,23): error TS2304: Cannot find name 'currentNode'.
+src/scenes/dialogue.ts(667,7): error TS2304: Cannot find name 'textObject'.
+src/scenes/dialogue.ts(667,25): error TS2304: Cannot find name 'currentNode'.
+src/scenes/dialogue.ts(668,7): error TS2304: Cannot find name 'isTyping'.
+src/scenes/dialogue.ts(671,15): error TS2304: Cannot find name 'currentNode'.
+src/scenes/dialogue.ts(672,9): error TS2304: Cannot find name 'currentNode'.
+src/scenes/dialogue.ts(672,29): error TS2304: Cannot find name 'currentNode'.
+src/scenes/dialogue.ts(673,5): error TS2554: Expected 2 arguments, but got 1.
+src/scenes/ending.ts(6,20): error TS2305: Module '"../core/eventBus.ts"' has no exported member 'Unsubscribe'.
+src/scenes/ending.ts(9,10): error TS2305: Module '"../core/save.ts"' has no exported member 'SaveSystem'.
+src/scenes/ending.ts(28,5): error TS2353: Object literal may only specify known properties, and 'inputUnsubscribers' does not exist in type 'Scene'.
+src/scenes/ending.ts(48,28): error TS2693: 'ParticleSystem' only refers to a type, but is being used as a value here.
+src/scenes/ending.ts(49,32): error TS18047: 'particleSystem' is possibly 'null'.
+src/scenes/ending.ts(126,11): error TS2339: Property 'flags' does not exist on type 'GameState'.
+src/scenes/ending.ts(126,52): error TS2339: Property 'stats' does not exist on type 'GameState'.
+src/scenes/ending.ts(126,59): error TS2339: Property 'worldState' does not exist on type 'GameState'.
+src/scenes/ending.ts(141,25): error TS2339: Property 'unravel' does not exist on type 'SignatureMechanicState'.
+src/scenes/ending.ts(142,25): error TS2339: Property 'reweave' does not exist on type 'SignatureMechanicState'.
+src/scenes/ending.ts(377,8): error TS2304: Cannot find name 'endingContainer'.
+src/scenes/ending.ts(380,17): error TS18047: 'renderer' is possibly 'null'.
+src/scenes/ending.ts(380,44): error TS18047: 'renderer' is possibly 'null'.
+src/scenes/ending.ts(382,3): error TS2304: Cannot find name 'endingContainer'.
+src/scenes/ending.ts(386,19): error TS18047: 'renderer' is possibly 'null'.
+src/scenes/ending.ts(386,46): error TS18047: 'renderer' is possibly 'null'.
+src/scenes/ending.ts(387,22): error TS2304: Cannot find name 'endingData'.
+src/scenes/ending.ts(388,3): error TS2304: Cannot find name 'endingContainer'.
+src/scenes/ending.ts(392,8): error TS2304: Cannot find name 'endingContainer'.
+src/scenes/ending.ts(392,28): error TS2304: Cannot find name 'endingData'.
+src/scenes/ending.ts(396,3): error TS2304: Cannot find name 'endingContainer'.
+src/scenes/ending.ts(400,11): error TS2304: Cannot find name 'endingData'.
+src/scenes/ending.ts(401,84): error TS2304: Cannot find name 'endingData'.
+src/scenes/ending.ts(404,13): error TS18047: 'renderer' is possibly 'null'.
+src/scenes/ending.ts(412,11): error TS2304: Cannot find name 'endingData'.
+src/scenes/ending.ts(416,16): error TS18047: 'renderer' is possibly 'null'.
+src/scenes/ending.ts(438,20): error TS18047: 'renderer' is possibly 'null'.
+src/scenes/ending.ts(439,20): error TS18047: 'renderer' is possibly 'null'.
+src/scenes/ending.ts(445,34): error TS2694: Namespace '"C:/Users/elija/A_PERFECT_WORLD/node_modules/pixi.js/lib/index.legacy"' has no exported member 'DisplayObject'.
+src/scenes/ending.ts(461,19): error TS2304: Cannot find name 'endingContainer'.
+src/scenes/ending.ts(469,5): error TS2304: Cannot find name 'phase'.
+src/scenes/ending.ts(470,5): error TS2304: Cannot find name 'currentLine'.
+src/scenes/ending.ts(471,5): error TS2304: Cannot find name 'textProgress'.
+src/scenes/ending.ts(477,8): error TS2304: Cannot find name 'endingData'.
+src/scenes/ending.ts(477,23): error TS2304: Cannot find name 'endingContainer'.
+src/scenes/ending.ts(479,26): error TS2304: Cannot find name 'endingContainer'.
+src/scenes/ending.ts(482,7): error TS2304: Cannot find name 'currentLine'.
+src/scenes/ending.ts(482,22): error TS2304: Cannot find name 'endingData'.
+src/scenes/ending.ts(484,20): error TS2304: Cannot find name 'endingData'.
+src/scenes/ending.ts(484,37): error TS2304: Cannot find name 'currentLine'.
+src/scenes/ending.ts(487,138): error TS2304: Cannot find name 'endingContainer'.
+src/scenes/ending.ts(490,12): error TS2304: Cannot find name 'endingContainer'.
+src/scenes/ending.ts(491,12): error TS2304: Cannot find name 'currentLine'.
+src/scenes/ending.ts(492,23): error TS2304: Cannot find name 'currentLine'.
+src/scenes/ending.ts(497,5): error TS2304: Cannot find name 'currentLine'.
+src/scenes/ending.ts(498,5): error TS2304: Cannot find name 'textProgress'.
+src/scenes/ending.ts(505,8): error TS2304: Cannot find name 'endingData'.
+src/scenes/ending.ts(505,23): error TS2304: Cannot find name 'endingContainer'.
+src/scenes/ending.ts(507,26): error TS2304: Cannot find name 'endingContainer'.
+src/scenes/ending.ts(510,54): error TS2304: Cannot find name 'currentLine'.
+src/scenes/ending.ts(513,20): error TS2304: Cannot find name 'endingData'.
+src/scenes/ending.ts(513,37): error TS2304: Cannot find name 'currentLine'.
+src/scenes/ending.ts(514,36): error TS2304: Cannot find name 'textProgress'.
+src/scenes/ending.ts(518,5): error TS2304: Cannot find name 'currentLine'.
+src/scenes/ending.ts(519,5): error TS2304: Cannot find name 'textProgress'.
+src/scenes/ending.ts(525,8): error TS2304: Cannot find name 'endingContainer'.
+src/scenes/ending.ts(525,28): error TS2304: Cannot find name 'endingData'.
+src/scenes/ending.ts(525,43): error TS2304: Cannot find name 'state'.
+src/scenes/ending.ts(527,19): error TS2304: Cannot find name 'endingContainer'.
+src/scenes/ending.ts(539,11): error TS2304: Cannot find name 'phase'.
+src/scenes/ending.ts(547,22): error TS2304: Cannot find name 'endingContainer'.
+src/scenes/ending.ts(551,19): error TS2304: Cannot find name 'endingContainer'.
+src/scenes/ending.ts(556,22): error TS2304: Cannot find name 'endingData'.
+src/scenes/ending.ts(560,17): error TS2304: Cannot find name 'endingData'.
+src/scenes/ending.ts(560,38): error TS7006: Parameter 's' implicitly has an 'any' type.
+src/scenes/ending.ts(565,18): error TS7006: Parameter 'stat' implicitly has an 'any' type.
+src/scenes/ending.ts(565,24): error TS7006: Parameter 'index' implicitly has an 'any' type.
+src/scenes/ending.ts(585,7): error TS2304: Cannot find name 'endingData'.
+src/scenes/ending.ts(595,5): error TS2304: Cannot find name 'endingData'.
+src/scenes/ending.ts(595,33): error TS7006: Parameter 'unlock' implicitly has an 'any' type.
+src/scenes/ending.ts(595,41): error TS7006: Parameter 'i' implicitly has an 'any' type.
+src/scenes/ending.ts(611,8): error TS2304: Cannot find name 'state'.
+src/scenes/ending.ts(614,44): error TS2304: Cannot find name 'state'.
+src/scenes/ending.ts(615,55): error TS2304: Cannot find name 'state'.
+src/scenes/ending.ts(615,88): error TS18046: 'r' is of type 'unknown'.
+src/scenes/ending.ts(616,36): error TS2304: Cannot find name 'state'.
+src/scenes/ending.ts(617,38): error TS2304: Cannot find name 'state'.
+src/scenes/ending.ts(618,36): error TS2304: Cannot find name 'state'.
+src/scenes/ending.ts(619,39): error TS2304: Cannot find name 'state'.
+src/scenes/ending.ts(620,35): error TS2304: Cannot find name 'state'.
+src/scenes/ending.ts(621,32): error TS2304: Cannot find name 'state'.
+src/scenes/ending.ts(622,49): error TS2304: Cannot find name 'state'.
+src/scenes/ending.ts(623,36): error TS2304: Cannot find name 'state'.
+src/scenes/ending.ts(623,92): error TS2304: Cannot find name 'state'.
+src/scenes/ending.ts(630,8): error TS2304: Cannot find name 'state'.
+src/scenes/ending.ts(633,9): error TS2304: Cannot find name 'state'.
+src/scenes/ending.ts(636,9): error TS2304: Cannot find name 'state'.
+src/scenes/ending.ts(651,3): error TS2304: Cannot find name 'scene'.
+src/scenes/ending.ts(652,3): error TS2304: Cannot find name 'scene'.
+src/scenes/ending.ts(653,3): error TS2304: Cannot find name 'scene'.
+src/scenes/ending.ts(657,3): error TS2304: Cannot find name 'scene'.
+src/scenes/ending.ts(657,36): error TS7006: Parameter 'unsub' implicitly has an 'any' type.
+src/scenes/ending.ts(658,3): error TS2304: Cannot find name 'scene'.
+src/scenes/ending.ts(662,7): error TS2304: Cannot find name 'phase'.
+src/scenes/ending.ts(663,3): error TS2304: Cannot find name 'phase'.
+src/scenes/ending.ts(669,7): error TS2304: Cannot find name 'phase'.
+src/scenes/ending.ts(676,19): error TS2304: Cannot find name 'endingContainer'.
+src/scenes/ending.ts(684,74): error TS2304: Cannot find name 'currentEnding'.
+src/scenes/ending.ts(689,70): error TS2304: Cannot find name 'currentEnding'.
+src/scenes/inventory.ts(6,20): error TS2305: Module '"../core/eventBus.ts"' has no exported member 'Unsubscribe'.
+src/scenes/inventory.ts(112,8): error TS2304: Cannot find name 'inventoryContainer'.
+src/scenes/inventory.ts(118,3): error TS2304: Cannot find name 'inventoryContainer'.
+src/scenes/inventory.ts(121,3): error TS2304: Cannot find name 'categories'.
+src/scenes/inventory.ts(121,23): error TS7006: Parameter 'cat' implicitly has an 'any' type.
+src/scenes/inventory.ts(121,28): error TS7006: Parameter 'index' implicitly has an 'any' type.
+src/scenes/inventory.ts(126,30): error TS2304: Cannot find name 'currentCategory'.
+src/scenes/inventory.ts(145,7): error TS2304: Cannot find name 'currentCategory'.
+src/scenes/inventory.ts(146,7): error TS2304: Cannot find name 'selectedIndex'.
+src/scenes/inventory.ts(155,8): error TS2304: Cannot find name 'inventoryContainer'.
+src/scenes/inventory.ts(156,24): error TS2304: Cannot find name 'inventoryContainer'.
+src/scenes/inventory.ts(159,3): error TS2304: Cannot find name 'categories'.
+src/scenes/inventory.ts(159,23): error TS7006: Parameter 'cat' implicitly has an 'any' type.
+src/scenes/inventory.ts(159,28): error TS7006: Parameter 'index' implicitly has an 'any' type.
+src/scenes/inventory.ts(162,30): error TS2304: Cannot find name 'currentCategory'.
+src/scenes/inventory.ts(178,8): error TS2304: Cannot find name 'itemList'.
+src/scenes/inventory.ts(181,24): error TS2304: Cannot find name 'itemList'.
+src/scenes/inventory.ts(182,25): error TS2304: Cannot find name 'itemList'.
+src/scenes/inventory.ts(196,34): error TS2304: Cannot find name 'selectedIndex'.
+src/scenes/inventory.ts(259,7): error TS2304: Cannot find name 'selectedIndex'.
+src/scenes/inventory.ts(267,5): error TS2304: Cannot find name 'itemList'.
+src/scenes/inventory.ts(274,8): error TS2304: Cannot find name 'itemList'.
+src/scenes/inventory.ts(277,19): error TS2304: Cannot find name 'itemList'.
+src/scenes/inventory.ts(280,34): error TS2304: Cannot find name 'selectedIndex'.
+src/scenes/inventory.ts(291,8): error TS2304: Cannot find name 'inventoryContainer'.
+src/scenes/inventory.ts(293,20): error TS2304: Cannot find name 'inventoryContainer'.
+src/scenes/inventory.ts(294,17): error TS2304: Cannot find name 'inventoryContainer'.
+src/scenes/inventory.ts(300,3): error TS2304: Cannot find name 'inventoryContainer'.
+src/scenes/inventory.ts(304,22): error TS2304: Cannot find name 'selectedIndex'.
+src/scenes/inventory.ts(398,8): error TS2304: Cannot find name 'inventoryContainer'.
+src/scenes/inventory.ts(402,50): error TS2339: Property 'weight' does not exist on type 'InventoryState'.
+src/scenes/inventory.ts(402,76): error TS2339: Property 'maxWeight' does not exist on type 'InventoryState'.
+src/scenes/inventory.ts(403,86): error TS2339: Property 'maxSlots' does not exist on type 'InventoryState'.
+src/scenes/inventory.ts(404,55): error TS2339: Property 'loomPieces' does not exist on type 'InventoryState'.
+src/scenes/inventory.ts(413,5): error TS2304: Cannot find name 'inventoryContainer'.
+src/scenes/inventory.ts(437,11): error TS2304: Cannot find name 'currentCategory'.
+src/scenes/inventory.ts(558,3): error TS2304: Cannot find name 'currentCategory'.
+src/scenes/inventory.ts(558,22): error TS2304: Cannot find name 'currentCategory'.
+src/scenes/inventory.ts(558,44): error TS2304: Cannot find name 'categories'.
+src/scenes/inventory.ts(558,65): error TS2304: Cannot find name 'categories'.
+src/scenes/inventory.ts(559,3): error TS2304: Cannot find name 'selectedIndex'.
+src/scenes/inventory.ts(566,3): error TS2304: Cannot find name 'currentCategory'.
+src/scenes/inventory.ts(566,22): error TS2304: Cannot find name 'currentCategory'.
+src/scenes/inventory.ts(566,45): error TS2304: Cannot find name 'categories'.
+src/scenes/inventory.ts(567,3): error TS2304: Cannot find name 'selectedIndex'.
+src/scenes/inventory.ts(576,3): error TS2304: Cannot find name 'selectedIndex'.
+src/scenes/inventory.ts(576,20): error TS2304: Cannot find name 'selectedIndex'.
+src/scenes/inventory.ts(585,3): error TS2304: Cannot find name 'selectedIndex'.
+src/scenes/inventory.ts(585,20): error TS2304: Cannot find name 'selectedIndex'.
+src/scenes/inventory.ts(593,22): error TS2304: Cannot find name 'selectedIndex'.
+src/scenes/journal.ts(6,20): error TS2305: Module '"../core/eventBus.ts"' has no exported member 'Unsubscribe'.
+src/scenes/journal.ts(114,8): error TS2304: Cannot find name 'journalContainer'.
+src/scenes/journal.ts(120,3): error TS2304: Cannot find name 'journalContainer'.
+src/scenes/journal.ts(123,3): error TS2304: Cannot find name 'tabs'.
+src/scenes/journal.ts(123,17): error TS7006: Parameter 'tab' implicitly has an 'any' type.
+src/scenes/journal.ts(123,22): error TS7006: Parameter 'index' implicitly has an 'any' type.
+src/scenes/journal.ts(128,32): error TS2304: Cannot find name 'currentTab'.
+src/scenes/journal.ts(153,7): error TS2304: Cannot find name 'currentTab'.
+src/scenes/journal.ts(154,7): error TS2304: Cannot find name 'scrollOffset'.
+src/scenes/journal.ts(155,7): error TS2304: Cannot find name 'selectedEntry'.
+src/scenes/journal.ts(164,8): error TS2304: Cannot find name 'journalContainer'.
+src/scenes/journal.ts(166,24): error TS2304: Cannot find name 'journalContainer'.
+src/scenes/journal.ts(169,3): error TS2304: Cannot find name 'tabs'.
+src/scenes/journal.ts(169,17): error TS7006: Parameter 'tab' implicitly has an 'any' type.
+src/scenes/journal.ts(169,22): error TS7006: Parameter 'index' implicitly has an 'any' type.
+src/scenes/journal.ts(173,32): error TS2304: Cannot find name 'currentTab'.
+src/scenes/journal.ts(188,8): error TS2304: Cannot find name 'journalContainer'.
+src/scenes/journal.ts(191,20): error TS2304: Cannot find name 'journalContainer'.
+src/scenes/journal.ts(192,17): error TS2304: Cannot find name 'journalContainer'.
+src/scenes/journal.ts(198,3): error TS2304: Cannot find name 'journalContainer'.
+src/scenes/journal.ts(211,11): error TS2304: Cannot find name 'currentTab'.
+src/scenes/journal.ts(230,25): error TS2304: Cannot find name 'scrollOffset'.
+src/scenes/journal.ts(348,5): error TS2304: Cannot find name 'selectedEntry'.
+src/scenes/journal.ts(355,9): error TS2304: Cannot find name 'selectedEntry'.
+src/scenes/journal.ts(355,34): error TS2304: Cannot find name 'selectedEntry'.
+src/scenes/journal.ts(724,3): error TS2304: Cannot find name 'currentTab'.
+src/scenes/journal.ts(724,17): error TS2304: Cannot find name 'currentTab'.
+src/scenes/journal.ts(724,34): error TS2304: Cannot find name 'tabs'.
+src/scenes/journal.ts(724,49): error TS2304: Cannot find name 'tabs'.
+src/scenes/journal.ts(725,3): error TS2304: Cannot find name 'scrollOffset'.
+src/scenes/journal.ts(726,3): error TS2304: Cannot find name 'selectedEntry'.
+src/scenes/journal.ts(733,3): error TS2304: Cannot find name 'currentTab'.
+src/scenes/journal.ts(733,17): error TS2304: Cannot find name 'currentTab'.
+src/scenes/journal.ts(733,35): error TS2304: Cannot find name 'tabs'.
+src/scenes/journal.ts(734,3): error TS2304: Cannot find name 'scrollOffset'.
+src/scenes/journal.ts(735,3): error TS2304: Cannot find name 'selectedEntry'.
+src/scenes/journal.ts(742,3): error TS2304: Cannot find name 'scrollOffset'.
+src/scenes/journal.ts(742,30): error TS2304: Cannot find name 'scrollOffset'.
+src/scenes/journal.ts(743,19): error TS2304: Cannot find name 'journalContainer'.
+src/scenes/journal.ts(744,81): error TS2304: Cannot find name 'scrollOffset'.
+src/scenes/journal.ts(748,19): error TS2304: Cannot find name 'journalContainer'.
+src/scenes/journal.ts(751,5): error TS2304: Cannot find name 'scrollOffset'.
+src/scenes/journal.ts(751,40): error TS2304: Cannot find name 'scrollOffset'.
+src/scenes/journal.ts(752,70): error TS2304: Cannot find name 'scrollOffset'.
+src/scenes/loadGame.ts(6,20): error TS2305: Module '"../core/eventBus.ts"' has no exported member 'Unsubscribe'.
+src/scenes/loadGame.ts(9,10): error TS2305: Module '"../core/save.ts"' has no exported member 'SaveSystem'.
+src/scenes/loadGame.ts(102,8): error TS2304: Cannot find name 'loadGameContainer'.
+src/scenes/loadGame.ts(104,20): error TS2304: Cannot find name 'loadGameContainer'.
+src/scenes/loadGame.ts(105,17): error TS2304: Cannot find name 'loadGameContainer'.
+src/scenes/loadGame.ts(111,3): error TS2304: Cannot find name 'loadGameContainer'.
+src/scenes/loadGame.ts(117,3): error TS2304: Cannot find name 'saveSlots'.
+src/scenes/loadGame.ts(117,22): error TS7006: Parameter 'slot' implicitly has an 'any' type.
+src/scenes/loadGame.ts(117,28): error TS7006: Parameter 'index' implicitly has an 'any' type.
+src/scenes/loadGame.ts(125,34): error TS2304: Cannot find name 'selectedSlot'.
+src/scenes/loadGame.ts(237,7): error TS2304: Cannot find name 'selectedSlot'.
+src/scenes/loadGame.ts(255,15): error TS2304: Cannot find name 'saveSlots'.
+src/scenes/loadGame.ts(304,8): error TS2304: Cannot find name 'loadGameContainer'.
+src/scenes/loadGame.ts(305,26): error TS2304: Cannot find name 'loadGameContainer'.
+src/scenes/loadGame.ts(308,3): error TS2304: Cannot find name 'saveSlots'.
+src/scenes/loadGame.ts(308,22): error TS7006: Parameter 'slot' implicitly has an 'any' type.
+src/scenes/loadGame.ts(308,28): error TS7006: Parameter 'index' implicitly has an 'any' type.
+src/scenes/loadGame.ts(312,34): error TS2304: Cannot find name 'selectedSlot'.
+src/scenes/loadGame.ts(324,8): error TS2304: Cannot find name 'loadGameContainer'.
+src/scenes/loadGame.ts(326,20): error TS2304: Cannot find name 'loadGameContainer'.
+src/scenes/loadGame.ts(327,17): error TS2304: Cannot find name 'loadGameContainer'.
+src/scenes/loadGame.ts(333,3): error TS2304: Cannot find name 'loadGameContainer'.
+src/scenes/loadGame.ts(335,16): error TS2304: Cannot find name 'saveSlots'.
+src/scenes/loadGame.ts(335,26): error TS2304: Cannot find name 'selectedSlot'.
+src/scenes/loadGame.ts(484,8): error TS2304: Cannot find name 'loadGameContainer'.
+src/scenes/loadGame.ts(486,16): error TS2304: Cannot find name 'saveSlots'.
+src/scenes/loadGame.ts(486,26): error TS2304: Cannot find name 'selectedSlot'.
+src/scenes/loadGame.ts(496,3): error TS2304: Cannot find name 'loadGameContainer'.
+src/scenes/loadGame.ts(505,3): error TS2304: Cannot find name 'loadGameContainer'.
+src/scenes/loadGame.ts(509,21): error TS2304: Cannot find name 'selectedSlot'.
+src/scenes/loadGame.ts(520,5): error TS2304: Cannot find name 'loadGameContainer'.
+src/scenes/loadGame.ts(529,5): error TS2304: Cannot find name 'loadGameContainer'.
+src/scenes/loadGame.ts(532,25): error TS2304: Cannot find name 'selectedSlot'.
+src/scenes/loadGame.ts(543,3): error TS2304: Cannot find name 'loadGameContainer'.
+src/scenes/loadGame.ts(552,3): error TS2304: Cannot find name 'loadGameContainer'.
+src/scenes/loadGame.ts(566,5): error TS2304: Cannot find name 'loadGameContainer'.
+src/scenes/loadGame.ts(575,5): error TS2304: Cannot find name 'loadGameContainer'.
+src/scenes/loadGame.ts(578,16): error TS2304: Cannot find name 'selectedSlot'.
+src/scenes/loadGame.ts(589,3): error TS2304: Cannot find name 'loadGameContainer'.
+src/scenes/loadGame.ts(598,3): error TS2304: Cannot find name 'loadGameContainer'.
+src/scenes/loadGame.ts(606,3): error TS2304: Cannot find name 'showConfirmDelete'.
+src/scenes/loadGame.ts(612,7): error TS2304: Cannot find name 'saveSlots'.
+src/scenes/loadGame.ts(613,7): error TS2304: Cannot find name 'selectedSlot'.
+src/scenes/loadGame.ts(613,31): error TS2304: Cannot find name 'selectedSlot'.
+src/scenes/loadGame.ts(613,45): error TS2304: Cannot find name 'saveSlots'.
+src/scenes/loadGame.ts(617,7): error TS2304: Cannot find name 'showConfirmDelete'.
+src/scenes/loadGame.ts(621,7): error TS2304: Cannot find name 'showConfirmDelete'.
+src/scenes/loadGame.ts(647,11): error TS2304: Cannot find name 'saveSlots'.
+src/scenes/loadGame.ts(738,7): error TS2304: Cannot find name 'saveSlots'.
+src/scenes/loadGame.ts(739,3): error TS2304: Cannot find name 'selectedSlot'.
+src/scenes/loadGame.ts(739,19): error TS2304: Cannot find name 'selectedSlot'.
+src/scenes/loadGame.ts(739,38): error TS2304: Cannot find name 'saveSlots'.
+src/scenes/loadGame.ts(739,58): error TS2304: Cannot find name 'saveSlots'.
+src/scenes/loadGame.ts(746,7): error TS2304: Cannot find name 'saveSlots'.
+src/scenes/loadGame.ts(747,3): error TS2304: Cannot find name 'selectedSlot'.
+src/scenes/loadGame.ts(747,19): error TS2304: Cannot find name 'selectedSlot'.
+src/scenes/loadGame.ts(747,39): error TS2304: Cannot find name 'saveSlots'.
+src/scenes/loadGame.ts(754,16): error TS2304: Cannot find name 'saveSlots'.
+src/scenes/loadGame.ts(754,26): error TS2304: Cannot find name 'selectedSlot'.
+src/scenes/loadGame.ts(756,16): error TS2304: Cannot find name 'selectedSlot'.
+src/scenes/loadGame.ts(767,16): error TS2304: Cannot find name 'saveSlots'.
+src/scenes/loadGame.ts(767,26): error TS2304: Cannot find name 'selectedSlot'.
+src/scenes/loadGame.ts(769,23): error TS2304: Cannot find name 'selectedSlot'.
+src/scenes/loadGame.ts(778,16): error TS2304: Cannot find name 'saveSlots'.
+src/scenes/loadGame.ts(778,26): error TS2304: Cannot find name 'selectedSlot'.
+src/scenes/loadGame.ts(780,14): error TS2304: Cannot find name 'selectedSlot'.
+src/scenes/mainMenu.ts(80,17): error TS18047: 'renderer' is possibly 'null'.
+src/scenes/mainMenu.ts(80,44): error TS18047: 'renderer' is possibly 'null'.
+src/scenes/mainMenu.ts(89,16): error TS18047: 'renderer' is possibly 'null'.
+src/scenes/mainMenu.ts(89,48): error TS18047: 'renderer' is possibly 'null'.
+src/scenes/mainMenu.ts(89,75): error TS18047: 'renderer' is possibly 'null'.
+src/scenes/mainMenu.ts(99,29): error TS18047: 'renderer' is possibly 'null'.
+src/scenes/mainMenu.ts(100,29): error TS18047: 'renderer' is possibly 'null'.
+src/scenes/mainMenu.ts(118,13): error TS18047: 'renderer' is possibly 'null'.
+src/scenes/mainMenu.ts(135,16): error TS18047: 'renderer' is possibly 'null'.
+src/scenes/mainMenu.ts(142,34): error TS2339: Property 'env' does not exist on type 'ImportMeta'.
+src/scenes/mainMenu.ts(150,15): error TS18047: 'renderer' is possibly 'null'.
+src/scenes/mainMenu.ts(159,21): error TS18047: 'renderer' is possibly 'null'.
+src/scenes/mainMenu.ts(160,21): error TS18047: 'renderer' is possibly 'null'.
+src/scenes/mainMenu.ts(164,20): error TS2304: Cannot find name 'menuItems'.
+src/scenes/mainMenu.ts(166,3): error TS2304: Cannot find name 'menuItems'.
+src/scenes/mainMenu.ts(166,22): error TS7006: Parameter 'item' implicitly has an 'any' type.
+src/scenes/mainMenu.ts(166,28): error TS7006: Parameter 'index' implicitly has an 'any' type.
+src/scenes/mainMenu.ts(204,7): error TS2304: Cannot find name 'menuIndex'.
+src/scenes/mainMenu.ts(224,21): error TS2304: Cannot find name 'menuItems'.
+src/scenes/mainMenu.ts(232,3): error TS2304: Cannot find name 'menuItems'.
+src/scenes/mainMenu.ts(232,22): error TS7006: Parameter 'item' implicitly has an 'any' type.
+src/scenes/mainMenu.ts(232,28): error TS7006: Parameter 'index' implicitly has an 'any' type.
+src/scenes/mainMenu.ts(237,19): error TS2304: Cannot find name 'menuIndex'.
+src/scenes/mainMenu.ts(260,83): error TS2304: Cannot find name 'AUTOSAVE_SLOT'.
+src/scenes/mainMenu.ts(261,42): error TS2304: Cannot find name 'menuIndex'.
+src/scenes/mainMenu.ts(268,5): error TS2304: Cannot find name 'particles'.
+src/scenes/mainMenu.ts(269,26): error TS18047: 'renderer' is possibly 'null'.
+src/scenes/mainMenu.ts(270,26): error TS18047: 'renderer' is possibly 'null'.
+src/scenes/mainMenu.ts(302,25): error TS2304: Cannot find name 'time'.
+src/scenes/mainMenu.ts(303,25): error TS2304: Cannot find name 'time'.
+src/scenes/mainMenu.ts(310,30): error TS2304: Cannot find name 'time'.
+src/scenes/mainMenu.ts(334,3): error TS2304: Cannot find name 'menuIndex'.
+src/scenes/mainMenu.ts(334,16): error TS2304: Cannot find name 'menuIndex'.
+src/scenes/mainMenu.ts(334,32): error TS2304: Cannot find name 'menuItems'.
+src/scenes/mainMenu.ts(334,52): error TS2304: Cannot find name 'menuItems'.
+src/scenes/mainMenu.ts(340,3): error TS2304: Cannot find name 'menuIndex'.
+src/scenes/mainMenu.ts(340,16): error TS2304: Cannot find name 'menuIndex'.
+src/scenes/mainMenu.ts(340,33): error TS2304: Cannot find name 'menuItems'.
+src/scenes/mainMenu.ts(346,16): error TS2304: Cannot find name 'menuItems'.
+src/scenes/mainMenu.ts(346,26): error TS2304: Cannot find name 'menuIndex'.
+src/scenes/mainMenu.ts(362,38): error TS2304: Cannot find name 'AUTOSAVE_SLOT'.
+src/scenes/map.ts(105,8): error TS2304: Cannot find name 'mapContainer'.
+src/scenes/map.ts(108,17): error TS18047: 'renderer' is possibly 'null'.
+src/scenes/map.ts(109,18): error TS18047: 'renderer' is possibly 'null'.
+src/scenes/map.ts(121,3): error TS2304: Cannot find name 'mapContainer'.
+src/scenes/map.ts(136,3): error TS2304: Cannot find name 'mapContainer'.
+src/scenes/map.ts(139,3): error TS2304: Cannot find name 'regions'.
+src/scenes/map.ts(139,19): error TS7006: Parameter 'region' implicitly has an 'any' type.
+src/scenes/map.ts(141,32): error TS7006: Parameter 'connId' implicitly has an 'any' type.
+src/scenes/map.ts(142,20): error TS2304: Cannot find name 'regions'.
+src/scenes/map.ts(142,33): error TS7006: Parameter 'r' implicitly has an 'any' type.
+src/scenes/map.ts(150,3): error TS2304: Cannot find name 'regions'.
+src/scenes/map.ts(150,20): error TS7006: Parameter 'region' implicitly has an 'any' type.
+src/scenes/map.ts(150,28): error TS7006: Parameter 'index' implicitly has an 'any' type.
+src/scenes/map.ts(159,8): error TS2304: Cannot find name 'mapContainer'.
+src/scenes/map.ts(166,3): error TS2304: Cannot find name 'mapContainer'.
+src/scenes/map.ts(170,8): error TS2304: Cannot find name 'mapContainer'.
+src/scenes/map.ts(176,32): error TS2304: Cannot find name 'selectedRegion'.
+src/scenes/map.ts(182,3): error TS2304: Cannot find name 'mapContainer'.
+src/scenes/map.ts(267,7): error TS2304: Cannot find name 'selectedRegion'.
+src/scenes/map.ts(271,7): error TS2304: Cannot find name 'showDetails'.
+src/scenes/map.ts(272,7): error TS2304: Cannot find name 'detailRegion'.
+src/scenes/map.ts(279,8): error TS2304: Cannot find name 'mapContainer'.
+src/scenes/map.ts(282,18): error TS2304: Cannot find name 'regions'.
+src/scenes/map.ts(282,31): error TS7006: Parameter 'r' implicitly has an 'any' type.
+src/scenes/map.ts(292,3): error TS2304: Cannot find name 'mapContainer'.
+src/scenes/map.ts(320,8): error TS2304: Cannot find name 'mapContainer'.
+src/scenes/map.ts(325,14): error TS18047: 'renderer' is possibly 'null'.
+src/scenes/map.ts(326,3): error TS2304: Cannot find name 'mapContainer'.
+src/scenes/map.ts(372,8): error TS2304: Cannot find name 'mapContainer'.
+src/scenes/map.ts(374,3): error TS2304: Cannot find name 'regions'.
+src/scenes/map.ts(374,20): error TS7006: Parameter 'region' implicitly has an 'any' type.
+src/scenes/map.ts(374,28): error TS7006: Parameter 'index' implicitly has an 'any' type.
+src/scenes/map.ts(375,18): error TS2304: Cannot find name 'mapContainer'.
+src/scenes/map.ts(382,19): error TS2304: Cannot find name 'selectedRegion'.
+src/scenes/map.ts(402,8): error TS2304: Cannot find name 'mapContainer'.
+src/scenes/map.ts(405,20): error TS2304: Cannot find name 'mapContainer'.
+src/scenes/map.ts(406,17): error TS2304: Cannot find name 'mapContainer'.
+src/scenes/map.ts(410,17): error TS18047: 'renderer' is possibly 'null'.
+src/scenes/map.ts(411,18): error TS18047: 'renderer' is possibly 'null'.
+src/scenes/map.ts(417,3): error TS2304: Cannot find name 'mapContainer'.
+src/scenes/map.ts(486,41): error TS2339: Property 'flags' does not exist on type 'GameState'.
+src/scenes/map.ts(486,104): error TS2339: Property 'flags' does not exist on type 'GameState'.
+src/scenes/map.ts(558,5): error TS2304: Cannot find name 'showDetails'.
+src/scenes/map.ts(559,5): error TS2304: Cannot find name 'detailRegion'.
+src/scenes/map.ts(560,5): error TS2304: Cannot find name 'mapContainer'.
+src/scenes/map.ts(574,3): error TS2304: Cannot find name 'regions'.
+src/scenes/map.ts(574,19): error TS7006: Parameter 'region' implicitly has an 'any' type.
+src/scenes/map.ts(576,30): error TS2339: Property 'flags' does not exist on type 'GameState'.
+src/scenes/map.ts(600,7): error TS2304: Cannot find name 'showDetails'.
+src/scenes/map.ts(602,19): error TS2304: Cannot find name 'regions'.
+src/scenes/map.ts(602,27): error TS2304: Cannot find name 'selectedRegion'.
+src/scenes/map.ts(603,14): error TS2304: Cannot find name 'selectedRegion'.
+src/scenes/map.ts(605,3): error TS2304: Cannot find name 'regions'.
+src/scenes/map.ts(605,20): error TS7006: Parameter 'r' implicitly has an 'any' type.
+src/scenes/map.ts(605,23): error TS7006: Parameter 'i' implicitly has an 'any' type.
+src/scenes/map.ts(614,16): error TS2304: Cannot find name 'selectedRegion'.
+src/scenes/map.ts(615,5): error TS2304: Cannot find name 'selectedRegion'.
+src/scenes/map.ts(622,7): error TS2304: Cannot find name 'showDetails'.
+src/scenes/map.ts(623,19): error TS2304: Cannot find name 'regions'.
+src/scenes/map.ts(623,27): error TS2304: Cannot find name 'selectedRegion'.
+src/scenes/map.ts(624,14): error TS2304: Cannot find name 'selectedRegion'.
+src/scenes/map.ts(626,3): error TS2304: Cannot find name 'regions'.
+src/scenes/map.ts(626,20): error TS7006: Parameter 'r' implicitly has an 'any' type.
+src/scenes/map.ts(626,23): error TS7006: Parameter 'i' implicitly has an 'any' type.
+src/scenes/map.ts(635,16): error TS2304: Cannot find name 'selectedRegion'.
+src/scenes/map.ts(636,5): error TS2304: Cannot find name 'selectedRegion'.
+src/scenes/map.ts(643,7): error TS2304: Cannot find name 'showDetails'.
+src/scenes/map.ts(644,19): error TS2304: Cannot find name 'regions'.
+src/scenes/map.ts(644,27): error TS2304: Cannot find name 'selectedRegion'.
+src/scenes/map.ts(645,14): error TS2304: Cannot find name 'selectedRegion'.
+src/scenes/map.ts(647,3): error TS2304: Cannot find name 'regions'.
+src/scenes/map.ts(647,20): error TS7006: Parameter 'r' implicitly has an 'any' type.
+src/scenes/map.ts(647,23): error TS7006: Parameter 'i' implicitly has an 'any' type.
+src/scenes/map.ts(656,16): error TS2304: Cannot find name 'selectedRegion'.
+src/scenes/map.ts(657,5): error TS2304: Cannot find name 'selectedRegion'.
+src/scenes/map.ts(664,7): error TS2304: Cannot find name 'showDetails'.
+src/scenes/map.ts(665,19): error TS2304: Cannot find name 'regions'.
+src/scenes/map.ts(665,27): error TS2304: Cannot find name 'selectedRegion'.
+src/scenes/map.ts(666,14): error TS2304: Cannot find name 'selectedRegion'.
+src/scenes/map.ts(668,3): error TS2304: Cannot find name 'regions'.
+src/scenes/map.ts(668,20): error TS7006: Parameter 'r' implicitly has an 'any' type.
+src/scenes/map.ts(668,23): error TS7006: Parameter 'i' implicitly has an 'any' type.
+src/scenes/map.ts(677,16): error TS2304: Cannot find name 'selectedRegion'.
+src/scenes/map.ts(678,5): error TS2304: Cannot find name 'selectedRegion'.
+src/scenes/map.ts(685,7): error TS2304: Cannot find name 'showDetails'.
+src/scenes/map.ts(686,18): error TS2304: Cannot find name 'regions'.
+src/scenes/map.ts(686,26): error TS2304: Cannot find name 'selectedRegion'.
+src/scenes/map.ts(688,5): error TS2304: Cannot find name 'showDetails'.
+src/scenes/map.ts(689,5): error TS2304: Cannot find name 'detailRegion'.
+src/scenes/map.ts(696,7): error TS2304: Cannot find name 'showDetails'.
+src/scenes/map.ts(697,5): error TS2304: Cannot find name 'showDetails'.
+src/scenes/map.ts(698,5): error TS2304: Cannot find name 'detailRegion'.
+src/scenes/map.ts(699,19): error TS2304: Cannot find name 'mapContainer'.
+src/scenes/map.ts(700,16): error TS2304: Cannot find name 'mapContainer'.
+src/scenes/newGame.ts(6,20): error TS2305: Module '"../core/eventBus.ts"' has no exported member 'Unsubscribe'.
+src/scenes/newGame.ts(9,10): error TS2305: Module '"../core/save.ts"' has no exported member 'SaveSystem'.
+src/scenes/newGame.ts(119,8): error TS2304: Cannot find name 'newGameContainer'.
+src/scenes/newGame.ts(123,3): error TS2304: Cannot find name 'newGameContainer'.
+src/scenes/newGame.ts(127,17): error TS18047: 'renderer' is possibly 'null'.
+src/scenes/newGame.ts(127,44): error TS18047: 'renderer' is possibly 'null'.
+src/scenes/newGame.ts(135,26): error TS18047: 'renderer' is possibly 'null'.
+src/scenes/newGame.ts(136,26): error TS18047: 'renderer' is possibly 'null'.
+src/scenes/newGame.ts(137,32): error TS18047: 'renderer' is possibly 'null'.
+src/scenes/newGame.ts(138,32): error TS18047: 'renderer' is possibly 'null'.
+src/scenes/newGame.ts(156,8): error TS2304: Cannot find name 'newGameContainer'.
+src/scenes/newGame.ts(157,23): error TS2304: Cannot find name 'newGameContainer'.
+src/scenes/newGame.ts(166,41): error TS2304: Cannot find name 'newGameContainer'.
+src/scenes/newGame.ts(167,41): error TS2304: Cannot find name 'newGameContainer'.
+src/scenes/newGame.ts(183,8): error TS2304: Cannot find name 'newGameContainer'.
+src/scenes/newGame.ts(189,3): error TS2304: Cannot find name 'newGameContainer'.
+src/scenes/newGame.ts(192,22): error TS2304: Cannot find name 'steps'.
+src/scenes/newGame.ts(195,3): error TS2304: Cannot find name 'steps'.
+src/scenes/newGame.ts(195,18): error TS7006: Parameter 'step' implicitly has an 'any' type.
+src/scenes/newGame.ts(195,24): error TS7006: Parameter 'index' implicitly has an 'any' type.
+src/scenes/newGame.ts(199,17): error TS2304: Cannot find name 'steps'.
+src/scenes/newGame.ts(203,36): error TS2304: Cannot find name 'currentStep'.
+src/scenes/newGame.ts(210,31): error TS2304: Cannot find name 'currentStep'.
+src/scenes/newGame.ts(211,30): error TS2304: Cannot find name 'currentStep'.
+src/scenes/newGame.ts(240,8): error TS2304: Cannot find name 'newGameContainer'.
+src/scenes/newGame.ts(242,20): error TS2304: Cannot find name 'newGameContainer'.
+src/scenes/newGame.ts(243,17): error TS2304: Cannot find name 'newGameContainer'.
+src/scenes/newGame.ts(249,3): error TS2304: Cannot find name 'newGameContainer'.
+src/scenes/newGame.ts(251,11): error TS2304: Cannot find name 'currentStep'.
+src/scenes/newGame.ts(281,3): error TS2304: Cannot find name 'saveSlots'.
+src/scenes/newGame.ts(281,22): error TS7006: Parameter 'slot' implicitly has an 'any' type.
+src/scenes/newGame.ts(281,28): error TS7006: Parameter 'index' implicitly has an 'any' type.
+src/scenes/newGame.ts(288,34): error TS2304: Cannot find name 'selectedSlot'.
+src/scenes/newGame.ts(342,7): error TS2304: Cannot find name 'selectedSlot'.
+src/scenes/newGame.ts(372,3): error TS2304: Cannot find name 'difficulties'.
+src/scenes/newGame.ts(372,25): error TS7006: Parameter 'diff' implicitly has an 'any' type.
+src/scenes/newGame.ts(372,31): error TS7006: Parameter 'index' implicitly has an 'any' type.
+src/scenes/newGame.ts(379,34): error TS2304: Cannot find name 'selectedDifficulty'.
+src/scenes/newGame.ts(426,7): error TS2304: Cannot find name 'selectedDifficulty'.
+src/scenes/newGame.ts(459,25): error TS2304: Cannot find name 'nameInputActive'.
+src/scenes/newGame.ts(460,27): error TS2304: Cannot find name 'nameInputActive'.
+src/scenes/newGame.ts(460,73): error TS2304: Cannot find name 'nameInputActive'.
+src/scenes/newGame.ts(467,5): error TS2304: Cannot find name 'nameInputActive'.
+src/scenes/newGame.ts(472,11): error TS2304: Cannot find name 'playerName'.
+src/scenes/newGame.ts(473,64): error TS2304: Cannot find name 'playerName'.
+src/scenes/newGame.ts(473,110): error TS2304: Cannot find name 'playerName'.
+src/scenes/newGame.ts(481,7): error TS2304: Cannot find name 'nameInputActive'.
+src/scenes/newGame.ts(510,5): error TS2304: Cannot find name 'playerName'.
+src/scenes/newGame.ts(519,14): error TS2304: Cannot find name 'playerName'.
+src/scenes/newGame.ts(520,59): error TS2304: Cannot find name 'playerName'.
+src/scenes/newGame.ts(548,3): error TS2304: Cannot find name 'origins'.
+src/scenes/newGame.ts(548,20): error TS7006: Parameter 'origin' implicitly has an 'any' type.
+src/scenes/newGame.ts(548,28): error TS7006: Parameter 'index' implicitly has an 'any' type.
+src/scenes/newGame.ts(555,34): error TS2304: Cannot find name 'selectedOrigin'.
+src/scenes/newGame.ts(603,7): error TS2304: Cannot find name 'selectedOrigin'.
+src/scenes/newGame.ts(647,11): error TS2304: Cannot find name 'playerName'.
+src/scenes/newGame.ts(656,16): error TS2304: Cannot find name 'difficulties'.
+src/scenes/newGame.ts(656,29): error TS2304: Cannot find name 'selectedDifficulty'.
+src/scenes/newGame.ts(675,18): error TS2304: Cannot find name 'origins'.
+src/scenes/newGame.ts(675,26): error TS2304: Cannot find name 'selectedOrigin'.
+src/scenes/newGame.ts(712,16): error TS2304: Cannot find name 'saveSlots'.
+src/scenes/newGame.ts(712,26): error TS2304: Cannot find name 'selectedSlot'.
+src/scenes/newGame.ts(714,19): error TS2304: Cannot find name 'selectedSlot'.
+src/scenes/newGame.ts(760,8): error TS2304: Cannot find name 'newGameContainer'.
+src/scenes/newGame.ts(763,7): error TS2304: Cannot find name 'currentStep'.
+src/scenes/newGame.ts(770,5): error TS2304: Cannot find name 'newGameContainer'.
+src/scenes/newGame.ts(779,5): error TS2304: Cannot find name 'newGameContainer'.
+src/scenes/newGame.ts(782,7): error TS2304: Cannot find name 'currentStep'.
+src/scenes/newGame.ts(783,7): error TS2304: Cannot find name 'nameInputActive'.
+src/scenes/newGame.ts(791,7): error TS2304: Cannot find name 'currentStep'.
+src/scenes/newGame.ts(791,21): error TS2304: Cannot find name 'steps'.
+src/scenes/newGame.ts(799,5): error TS2304: Cannot find name 'newGameContainer'.
+src/scenes/newGame.ts(808,5): error TS2304: Cannot find name 'newGameContainer'.
+src/scenes/newGame.ts(812,9): error TS2304: Cannot find name 'currentStep'.
+src/scenes/newGame.ts(813,9): error TS2304: Cannot find name 'nameInputActive'.
+src/scenes/newGame.ts(824,11): error TS2304: Cannot find name 'currentStep'.
+src/scenes/newGame.ts(827,20): error TS2304: Cannot find name 'playerName'.
+src/scenes/newGame.ts(827,52): error TS2304: Cannot find name 'playerName'.
+src/scenes/newGame.ts(837,16): error TS2339: Property 'name' does not exist on type 'PlayerState'.
+src/scenes/newGame.ts(837,23): error TS2304: Cannot find name 'playerName'.
+src/scenes/newGame.ts(838,16): error TS2339: Property 'origin' does not exist on type 'PlayerState'.
+src/scenes/newGame.ts(838,25): error TS2304: Cannot find name 'origins'.
+src/scenes/newGame.ts(838,33): error TS2304: Cannot find name 'selectedOrigin'.
+src/scenes/newGame.ts(839,9): error TS2339: Property 'settings' does not exist on type 'GameState'.
+src/scenes/newGame.ts(839,31): error TS2304: Cannot find name 'difficulties'.
+src/scenes/newGame.ts(839,44): error TS2304: Cannot find name 'selectedDifficulty'.
+src/scenes/newGame.ts(840,9): error TS2339: Property 'flags' does not exist on type 'GameState'.
+src/scenes/newGame.ts(841,9): error TS2339: Property 'stats' does not exist on type 'GameState'.
+src/scenes/newGame.ts(844,7): error TS2304: Cannot find name 'origins'.
+src/scenes/newGame.ts(844,15): error TS2304: Cannot find name 'selectedOrigin'.
+src/scenes/newGame.ts(845,29): error TS2339: Property 'threadSkills' does not exist on type 'SignatureMechanicState'.
+src/scenes/newGame.ts(845,47): error TS2304: Cannot find name 'origins'.
+src/scenes/newGame.ts(845,55): error TS2304: Cannot find name 'selectedOrigin'.
+src/scenes/newGame.ts(849,27): error TS2304: Cannot find name 'difficulties'.
+src/scenes/newGame.ts(849,40): error TS2304: Cannot find name 'selectedDifficulty'.
+src/scenes/newGame.ts(852,23): error TS2304: Cannot find name 'selectedSlot'.
+src/scenes/newGame.ts(852,66): error TS2339: Property 'meta' does not exist on type 'GameState'.
+src/scenes/newGame.ts(861,9): error TS2339: Property 'settings' does not exist on type 'GameState'.
+src/scenes/newGame.ts(865,31): error TS2339: Property 'unravel' does not exist on type 'SignatureMechanicState'.
+src/scenes/newGame.ts(866,31): error TS2339: Property 'reweave' does not exist on type 'SignatureMechanicState'.
+src/scenes/newGame.ts(867,13): error TS2339: Property 'settings' does not exist on type 'GameState'.
+src/scenes/newGame.ts(868,13): error TS2339: Property 'settings' does not exist on type 'GameState'.
+src/scenes/newGame.ts(871,31): error TS2339: Property 'unravel' does not exist on type 'SignatureMechanicState'.
+src/scenes/newGame.ts(872,31): error TS2339: Property 'reweave' does not exist on type 'SignatureMechanicState'.
+src/scenes/newGame.ts(873,13): error TS2339: Property 'settings' does not exist on type 'GameState'.
+src/scenes/newGame.ts(874,13): error TS2339: Property 'settings' does not exist on type 'GameState'.
+src/scenes/newGame.ts(877,31): error TS2339: Property 'unravel' does not exist on type 'SignatureMechanicState'.
+src/scenes/newGame.ts(878,31): error TS2339: Property 'reweave' does not exist on type 'SignatureMechanicState'.
+src/scenes/newGame.ts(879,13): error TS2339: Property 'settings' does not exist on type 'GameState'.
+src/scenes/newGame.ts(880,13): error TS2339: Property 'settings' does not exist on type 'GameState'.
+src/scenes/newGame.ts(883,13): error TS2339: Property 'settings' does not exist on type 'GameState'.
+src/scenes/newGame.ts(884,13): error TS2339: Property 'settings' does not exist on type 'GameState'.
+src/scenes/newGame.ts(885,31): error TS2339: Property 'unravel' does not exist on type 'SignatureMechanicState'.
+src/scenes/newGame.ts(886,31): error TS2339: Property 'reweave' does not exist on type 'SignatureMechanicState'.
+src/scenes/newGame.ts(948,7): error TS2304: Cannot find name 'currentStep'.
+src/scenes/newGame.ts(949,5): error TS2304: Cannot find name 'selectedSlot'.
+src/scenes/newGame.ts(949,21): error TS2304: Cannot find name 'selectedSlot'.
+src/scenes/newGame.ts(949,40): error TS2304: Cannot find name 'saveSlots'.
+src/scenes/newGame.ts(949,60): error TS2304: Cannot find name 'saveSlots'.
+src/scenes/newGame.ts(951,14): error TS2304: Cannot find name 'currentStep'.
+src/scenes/newGame.ts(952,5): error TS2304: Cannot find name 'selectedDifficulty'.
+src/scenes/newGame.ts(952,27): error TS2304: Cannot find name 'selectedDifficulty'.
+src/scenes/newGame.ts(952,52): error TS2304: Cannot find name 'difficulties'.
+src/scenes/newGame.ts(952,75): error TS2304: Cannot find name 'difficulties'.
+src/scenes/newGame.ts(954,14): error TS2304: Cannot find name 'currentStep'.
+src/scenes/newGame.ts(955,5): error TS2304: Cannot find name 'selectedOrigin'.
+src/scenes/newGame.ts(955,23): error TS2304: Cannot find name 'selectedOrigin'.
+src/scenes/newGame.ts(955,44): error TS2304: Cannot find name 'origins'.
+src/scenes/newGame.ts(955,62): error TS2304: Cannot find name 'origins'.
+src/scenes/newGame.ts(962,7): error TS2304: Cannot find name 'currentStep'.
+src/scenes/newGame.ts(963,5): error TS2304: Cannot find name 'selectedSlot'.
+src/scenes/newGame.ts(963,21): error TS2304: Cannot find name 'selectedSlot'.
+src/scenes/newGame.ts(963,41): error TS2304: Cannot find name 'saveSlots'.
+src/scenes/newGame.ts(965,14): error TS2304: Cannot find name 'currentStep'.
+src/scenes/newGame.ts(966,5): error TS2304: Cannot find name 'selectedDifficulty'.
+src/scenes/newGame.ts(966,27): error TS2304: Cannot find name 'selectedDifficulty'.
+src/scenes/newGame.ts(966,53): error TS2304: Cannot find name 'difficulties'.
+src/scenes/newGame.ts(968,14): error TS2304: Cannot find name 'currentStep'.
+src/scenes/newGame.ts(969,5): error TS2304: Cannot find name 'selectedOrigin'.
+src/scenes/newGame.ts(969,23): error TS2304: Cannot find name 'selectedOrigin'.
+src/scenes/newGame.ts(969,45): error TS2304: Cannot find name 'origins'.
+src/scenes/newGame.ts(976,7): error TS2304: Cannot find name 'currentStep'.
+src/scenes/newGame.ts(977,12): error TS2304: Cannot find name 'currentStep'.
+src/scenes/newGame.ts(978,12): error TS2304: Cannot find name 'currentStep'.
+src/scenes/newGame.ts(982,7): error TS2304: Cannot find name 'currentStep'.
+src/scenes/newGame.ts(983,12): error TS2304: Cannot find name 'currentStep'.
+src/scenes/newGame.ts(984,12): error TS2304: Cannot find name 'currentStep'.
+src/scenes/newGame.ts(988,7): error TS2304: Cannot find name 'currentStep'.
+src/scenes/newGame.ts(988,21): error TS2304: Cannot find name 'steps'.
+src/scenes/newGame.ts(989,5): error TS2304: Cannot find name 'currentStep'.
+src/scenes/newGame.ts(990,5): error TS2304: Cannot find name 'nameInputActive'.
+src/scenes/newGame.ts(994,14): error TS2304: Cannot find name 'currentStep'.
+src/scenes/newGame.ts(994,30): error TS2304: Cannot find name 'steps'.
+src/scenes/newGame.ts(1000,7): error TS2304: Cannot find name 'currentStep'.
+src/scenes/newGame.ts(1001,5): error TS2304: Cannot find name 'currentStep'.
+src/scenes/newGame.ts(1002,5): error TS2304: Cannot find name 'nameInputActive'.
+src/scenes/newGame.ts(1012,7): error TS2304: Cannot find name 'nameInputActive'.
+src/scenes/newGame.ts(1012,26): error TS2304: Cannot find name 'currentStep'.
+src/scenes/newGame.ts(1013,9): error TS2304: Cannot find name 'playerName'.
+src/scenes/newGame.ts(1014,7): error TS2304: Cannot find name 'playerName'.
+src/scenes/newGame.ts(1021,7): error TS2304: Cannot find name 'nameInputActive'.
+src/scenes/newGame.ts(1021,26): error TS2304: Cannot find name 'currentStep'.
+src/scenes/newGame.ts(1023,7): error TS2304: Cannot find name 'playerName'.
+src/scenes/newGame.ts(1023,20): error TS2304: Cannot find name 'playerName'.
+src/scenes/newGame.ts(1026,7): error TS2304: Cannot find name 'nameInputActive'.
+src/scenes/newGame.ts(1028,9): error TS2304: Cannot find name 'currentStep'.
+src/scenes/newGame.ts(1034,7): error TS2304: Cannot find name 'nameInputActive'.
+src/scenes/pause.ts(187,3): error TS2304: Cannot find name 'menuItems'.
+src/scenes/pause.ts(187,22): error TS7006: Parameter 'item' implicitly has an 'any' type.
+src/scenes/pause.ts(187,28): error TS7006: Parameter 'index' implicitly has an 'any' type.
+src/scenes/pause.ts(192,19): error TS2304: Cannot find name 'menuIndex'.
+src/scenes/pause.ts(230,3): error TS2304: Cannot find name 'menuIndex'.
+src/scenes/pause.ts(230,16): error TS2304: Cannot find name 'menuIndex'.
+src/scenes/pause.ts(230,32): error TS2304: Cannot find name 'menuItems'.
+src/scenes/pause.ts(230,52): error TS2304: Cannot find name 'menuItems'.
+src/scenes/pause.ts(236,3): error TS2304: Cannot find name 'menuIndex'.
+src/scenes/pause.ts(236,16): error TS2304: Cannot find name 'menuIndex'.
+src/scenes/pause.ts(236,33): error TS2304: Cannot find name 'menuItems'.
+src/scenes/pause.ts(242,16): error TS2304: Cannot find name 'menuItems'.
+src/scenes/pause.ts(242,26): error TS2304: Cannot find name 'menuIndex'.
+src/scenes/pause.ts(252,3): error TS2554: Expected 2 arguments, but got 1.
+src/scenes/pause.ts(287,28): error TS2304: Cannot find name 'AUTOSAVE_SLOT'.
+src/scenes/playing.ts(33,24): error TS18047: 'renderer' is possibly 'null'.
+src/scenes/playing.ts(52,7): error TS18047: 'renderer' is possibly 'null'.
+src/scenes/playing.ts(53,7): error TS18047: 'renderer' is possibly 'null'.
+src/scenes/playing.ts(88,9): error TS2304: Cannot find name 'renderer'.
+src/scenes/playing.ts(121,8): error TS2304: Cannot find name 'worldContainer'.
+src/scenes/playing.ts(124,3): error TS2304: Cannot find name 'worldContainer'.
+src/scenes/playing.ts(168,3): error TS18047: 'renderer' is possibly 'null'.
+src/scenes/playing.ts(168,32): error TS2554: Expected 1 arguments, but got 4.
+src/scenes/playing.ts(180,3): error TS18047: 'renderer' is possibly 'null'.
+src/scenes/playing.ts(195,8): error TS2304: Cannot find name 'worldContainer'.
+src/scenes/playing.ts(197,19): error TS18047: 'renderer' is possibly 'null'.
+src/scenes/playing.ts(198,22): error TS18047: 'renderer' is possibly 'null'.
+src/scenes/playing.ts(219,51): error TS2339: Property 'range' does not exist on type 'RNG'.
+src/scenes/playing.ts(220,53): error TS2339: Property 'range' does not exist on type 'RNG'.
+src/scenes/playing.ts(234,8): error TS2304: Cannot find name 'worldContainer'.
+src/scenes/playing.ts(240,3): error TS2304: Cannot find name 'worldContainer'.
+src/scenes/playing.ts(243,29): error TS2339: Property 'range' does not exist on type 'RNG'.
+src/scenes/playing.ts(245,19): error TS2339: Property 'range' does not exist on type 'RNG'.
+src/scenes/playing.ts(246,19): error TS2339: Property 'range' does not exist on type 'RNG'.
+src/scenes/playing.ts(247,19): error TS2339: Property 'range' does not exist on type 'RNG'.
+src/scenes/playing.ts(248,19): error TS2339: Property 'range' does not exist on type 'RNG'.
+src/scenes/playing.ts(255,5): error TS2304: Cannot find name 'worldContainer'.
+src/scenes/playing.ts(260,8): error TS2304: Cannot find name 'worldContainer'.
+src/scenes/playing.ts(263,25): error TS2339: Property 'range' does not exist on type 'RNG'.
+src/scenes/playing.ts(265,19): error TS2339: Property 'range' does not exist on type 'RNG'.
+src/scenes/playing.ts(266,19): error TS2339: Property 'range' does not exist on type 'RNG'.
+src/scenes/playing.ts(268,22): error TS2339: Property 'range' does not exist on type 'RNG'.
+src/scenes/playing.ts(305,5): error TS2304: Cannot find name 'worldContainer'.
+src/scenes/playing.ts(310,8): error TS2304: Cannot find name 'worldContainer'.
+src/scenes/playing.ts(314,3): error TS2304: Cannot find name 'playerSprite'.
+src/scenes/playing.ts(315,3): error TS2304: Cannot find name 'playerSprite'.
+src/scenes/playing.ts(316,3): error TS2304: Cannot find name 'playerSprite'.
+src/scenes/playing.ts(317,3): error TS2304: Cannot find name 'playerSprite'.
+src/scenes/playing.ts(324,3): error TS2304: Cannot find name 'playerSprite'.
+src/scenes/playing.ts(331,3): error TS2304: Cannot find name 'playerSprite'.
+src/scenes/playing.ts(337,3): error TS2304: Cannot find name 'playerSprite'.
+src/scenes/playing.ts(348,3): error TS2304: Cannot find name 'playerSprite'.
+src/scenes/playing.ts(354,3): error TS2304: Cannot find name 'playerSprite'.
+src/scenes/playing.ts(356,3): error TS2304: Cannot find name 'worldContainer'.
+src/scenes/playing.ts(356,27): error TS2304: Cannot find name 'playerSprite'.
+src/scenes/playing.ts(359,3): error TS2304: Cannot find name 'playerSprite'.
+src/scenes/playing.ts(360,3): error TS2304: Cannot find name 'playerSprite'.
+src/scenes/playing.ts(364,8): error TS2304: Cannot find name 'worldContainer'.
+src/scenes/playing.ts(401,5): error TS2304: Cannot find name 'worldContainer'.
+src/scenes/playing.ts(402,5): error TS2304: Cannot find name 'npcSprites'.
+src/scenes/playing.ts(408,26): error TS2339: Property 'range' does not exist on type 'RNG'.
+src/scenes/playing.ts(409,20): error TS2339: Property 'range' does not exist on type 'RNG'.
+src/scenes/playing.ts(412,22): error TS2339: Property 'range' does not exist on type 'RNG'.
+src/scenes/playing.ts(517,8): error TS2304: Cannot find name 'worldContainer'.
+src/scenes/playing.ts(554,5): error TS2304: Cannot find name 'worldContainer'.
+src/scenes/playing.ts(555,5): error TS2304: Cannot find name 'threadSprites'.
+src/scenes/playing.ts(645,8): error TS2304: Cannot find name 'playerSprite'.
+src/scenes/playing.ts(669,16): error TS2304: Cannot find name 'playerSprite'.
+src/scenes/playing.ts(670,16): error TS2304: Cannot find name 'playerSprite'.
+src/scenes/playing.ts(674,18): error TS18047: 'renderer' is possibly 'null'.
+src/scenes/playing.ts(674,34): error TS2339: Property 'bounds' does not exist on type 'Camera'.
+src/scenes/playing.ts(675,3): error TS2304: Cannot find name 'playerSprite'.
+src/scenes/playing.ts(676,3): error TS2304: Cannot find name 'playerSprite'.
+src/scenes/playing.ts(679,29): error TS2304: Cannot find name 'playerSprite'.
+src/scenes/playing.ts(680,29): error TS2304: Cannot find name 'playerSprite'.
+src/scenes/playing.ts(684,42): error TS2345: Argument of type '"run"' is not assignable to parameter of type 'ActionName'.
+src/scenes/playing.ts(696,23): error TS2345: Argument of type '"run"' is not assignable to parameter of type 'ActionName'.
+src/scenes/playing.ts(704,3): error TS2304: Cannot find name 'npcSprites'.
+src/scenes/playing.ts(704,23): error TS7006: Parameter 'npc' implicitly has an 'any' type.
+src/scenes/playing.ts(704,28): error TS7006: Parameter 'id' implicitly has an 'any' type.
+src/scenes/playing.ts(712,9): error TS2304: Cannot find name 'playerSprite'.
+src/scenes/playing.ts(713,39): error TS2304: Cannot find name 'playerSprite'.
+src/scenes/playing.ts(713,63): error TS2304: Cannot find name 'playerSprite'.
+src/scenes/playing.ts(729,3): error TS2304: Cannot find name 'threadSprites'.
+src/scenes/playing.ts(729,26): error TS7006: Parameter 'thread' implicitly has an 'any' type.
+src/scenes/playing.ts(729,34): error TS7006: Parameter 'id' implicitly has an 'any' type.
+src/scenes/playing.ts(753,9): error TS2304: Cannot find name 'playerSprite'.
+src/scenes/playing.ts(754,42): error TS2304: Cannot find name 'playerSprite'.
+src/scenes/playing.ts(754,69): error TS2304: Cannot find name 'playerSprite'.
+src/scenes/playing.ts(762,8): error TS2304: Cannot find name 'playerSprite'.
+src/scenes/playing.ts(768,3): error TS2304: Cannot find name 'npcSprites'.
+src/scenes/playing.ts(768,23): error TS7006: Parameter 'npc' implicitly has an 'any' type.
+src/scenes/playing.ts(768,28): error TS7006: Parameter 'id' implicitly has an 'any' type.
+src/scenes/playing.ts(769,37): error TS2304: Cannot find name 'playerSprite'.
+src/scenes/playing.ts(769,62): error TS2304: Cannot find name 'playerSprite'.
+src/scenes/playing.ts(777,3): error TS2304: Cannot find name 'threadSprites'.
+src/scenes/playing.ts(777,26): error TS7006: Parameter 'thread' implicitly has an 'any' type.
+src/scenes/playing.ts(777,34): error TS7006: Parameter 'id' implicitly has an 'any' type.
+src/scenes/playing.ts(778,40): error TS2304: Cannot find name 'playerSprite'.
+src/scenes/playing.ts(778,68): error TS2304: Cannot find name 'playerSprite'.
+src/scenes/playing.ts(787,8): error TS2304: Cannot find name 'playerSprite'.
+src/scenes/playing.ts(793,3): error TS2304: Cannot find name 'npcSprites'.
+src/scenes/playing.ts(793,23): error TS7006: Parameter 'npc' implicitly has an 'any' type.
+src/scenes/playing.ts(793,28): error TS7006: Parameter 'id' implicitly has an 'any' type.
+src/scenes/playing.ts(794,37): error TS2304: Cannot find name 'playerSprite'.
+src/scenes/playing.ts(794,62): error TS2304: Cannot find name 'playerSprite'.
+src/scenes/playing.ts(808,3): error TS2304: Cannot find name 'threadSprites'.
+src/scenes/playing.ts(808,26): error TS7006: Parameter 'thread' implicitly has an 'any' type.
+src/scenes/playing.ts(808,34): error TS7006: Parameter 'id' implicitly has an 'any' type.
+src/scenes/playing.ts(809,40): error TS2304: Cannot find name 'playerSprite'.
+src/scenes/playing.ts(809,68): error TS2304: Cannot find name 'playerSprite'.
+src/scenes/playing.ts(834,7): error TS2304: Cannot find name 'playerSprite'.
+src/scenes/playing.ts(835,5): error TS18047: 'renderer' is possibly 'null'.
+src/scenes/playing.ts(835,30): error TS2304: Cannot find name 'playerSprite'.
+src/scenes/playing.ts(835,46): error TS2304: Cannot find name 'playerSprite'.
+src/scenes/playing.ts(836,5): error TS18047: 'renderer' is possibly 'null'.
+src/scenes/playing.ts(838,3): error TS18047: 'renderer' is possibly 'null'.
+src/scenes/playing.ts(871,7): error TS18047: 'renderer' is possibly 'null'.
+src/scenes/playing.ts(872,7): error TS2554: Expected 2 arguments, but got 1.
+src/scenes/playing.ts(876,5): error TS18047: 'renderer' is possibly 'null'.
+src/scenes/settings.ts(6,20): error TS2305: Module '"../core/eventBus.ts"' has no exported member 'Unsubscribe'.
+src/scenes/settings.ts(110,8): error TS2304: Cannot find name 'settingsContainer'.
+src/scenes/settings.ts(116,3): error TS2304: Cannot find name 'settingsContainer'.
+src/scenes/settings.ts(119,3): error TS2304: Cannot find name 'tabs'.
+src/scenes/settings.ts(119,17): error TS7006: Parameter 'tab' implicitly has an 'any' type.
+src/scenes/settings.ts(119,22): error TS7006: Parameter 'index' implicitly has an 'any' type.
+src/scenes/settings.ts(124,30): error TS2304: Cannot find name 'currentTab'.
+src/scenes/settings.ts(143,7): error TS2304: Cannot find name 'currentTab'.
+src/scenes/settings.ts(144,7): error TS2304: Cannot find name 'selectedOption'.
+src/scenes/settings.ts(153,8): error TS2304: Cannot find name 'settingsContainer'.
+src/scenes/settings.ts(154,24): error TS2304: Cannot find name 'settingsContainer'.
+src/scenes/settings.ts(157,3): error TS2304: Cannot find name 'tabs'.
+src/scenes/settings.ts(157,17): error TS7006: Parameter 'tab' implicitly has an 'any' type.
+src/scenes/settings.ts(157,22): error TS7006: Parameter 'index' implicitly has an 'any' type.
+src/scenes/settings.ts(160,30): error TS2304: Cannot find name 'currentTab'.
+src/scenes/settings.ts(176,8): error TS2304: Cannot find name 'optionsList'.
+src/scenes/settings.ts(178,24): error TS2304: Cannot find name 'optionsList'.
+src/scenes/settings.ts(179,25): error TS2304: Cannot find name 'optionsList'.
+src/scenes/settings.ts(181,36): error TS2304: Cannot find name 'currentTab'.
+src/scenes/settings.ts(191,34): error TS2304: Cannot find name 'selectedOption'.
+src/scenes/settings.ts(212,7): error TS2304: Cannot find name 'selectedOption'.
+src/scenes/settings.ts(229,5): error TS2304: Cannot find name 'optionsList'.
+src/scenes/settings.ts(242,30): error TS2304: Cannot find name 'settings'.
+src/scenes/settings.ts(248,30): error TS2304: Cannot find name 'settings'.
+src/scenes/settings.ts(254,15): error TS2304: Cannot find name 'settings'.
+src/scenes/settings.ts(255,63): error TS2304: Cannot find name 'settings'.
+src/scenes/settings.ts(266,21): error TS2304: Cannot find name 'settings'.
+src/scenes/settings.ts(313,21): error TS2304: Cannot find name 'settings'.
+src/scenes/settings.ts(346,21): error TS2304: Cannot find name 'settings'.
+src/scenes/settings.ts(410,8): error TS2304: Cannot find name 'optionsList'.
+src/scenes/settings.ts(411,36): error TS2304: Cannot find name 'currentTab'.
+src/scenes/settings.ts(413,19): error TS2304: Cannot find name 'optionsList'.
+src/scenes/settings.ts(416,34): error TS2304: Cannot find name 'selectedOption'.
+src/scenes/settings.ts(514,8): error TS2304: Cannot find name 'settingsContainer'.
+src/scenes/settings.ts(522,3): error TS2304: Cannot find name 'settingsContainer'.
+src/scenes/settings.ts(531,3): error TS2304: Cannot find name 'settingsContainer'.
+src/scenes/settings.ts(534,18): error TS2304: Cannot find name 'settings'.
+src/scenes/settings.ts(545,3): error TS2304: Cannot find name 'settingsContainer'.
+src/scenes/settings.ts(554,3): error TS2304: Cannot find name 'settingsContainer'.
+src/scenes/settings.ts(557,5): error TS2304: Cannot find name 'settings'.
+src/scenes/settings.ts(568,3): error TS2304: Cannot find name 'settingsContainer'.
+src/scenes/settings.ts(577,3): error TS2304: Cannot find name 'settingsContainer'.
+src/scenes/settings.ts(580,5): error TS2304: Cannot find name 'settings'.
+src/scenes/settings.ts(587,3): error TS2304: Cannot find name 'settings'.
+src/scenes/settings.ts(587,26): error TS2304: Cannot find name 'settings'.
+src/scenes/settings.ts(593,19): error TS2304: Cannot find name 'settings'.
+src/scenes/settings.ts(601,3): error TS2304: Cannot find name 'settings'.
+src/scenes/settings.ts(607,3): error TS2304: Cannot find name 'settings'.
+src/scenes/settings.ts(613,8): error TS2304: Cannot find name 'optionsList'.
+src/scenes/settings.ts(614,17): error TS2304: Cannot find name 'optionsList'.
+src/scenes/settings.ts(617,35): error TS2304: Cannot find name 'currentTab'.
+src/scenes/settings.ts(620,17): error TS2304: Cannot find name 'settings'.
+src/scenes/settings.ts(679,17): error TS2304: Cannot find name 'optionsList'.
+src/scenes/settings.ts(690,22): error TS2304: Cannot find name 'settings'.
+src/scenes/settings.ts(693,7): error TS2304: Cannot find name 'settings'.
+src/scenes/settings.ts(728,9): error TS2304: Cannot find name 'settings'.
+src/scenes/settings.ts(735,13): error TS2304: Cannot find name 'settings'.
+src/scenes/settings.ts(736,12): error TS2304: Cannot find name 'settings'.
+src/scenes/settings.ts(737,10): error TS2304: Cannot find name 'settings'.
+src/scenes/settings.ts(738,14): error TS2304: Cannot find name 'settings'.
+src/scenes/settings.ts(739,12): error TS2304: Cannot find name 'settings'.
+src/scenes/settings.ts(743,29): error TS2304: Cannot find name 'settings'.
+src/scenes/settings.ts(746,51): error TS2304: Cannot find name 'settings'.
+src/scenes/settings.ts(747,51): error TS2304: Cannot find name 'settings'.
+src/scenes/settings.ts(748,56): error TS2304: Cannot find name 'settings'.
+src/scenes/settings.ts(839,36): error TS2304: Cannot find name 'currentTab'.
+src/scenes/settings.ts(840,26): error TS2304: Cannot find name 'selectedOption'.
+src/scenes/settings.ts(843,46): error TS2304: Cannot find name 'settings'.
+src/scenes/settings.ts(845,5): error TS2304: Cannot find name 'currentTab'.
+src/scenes/settings.ts(845,19): error TS2304: Cannot find name 'currentTab'.
+src/scenes/settings.ts(845,36): error TS2304: Cannot find name 'tabs'.
+src/scenes/settings.ts(845,51): error TS2304: Cannot find name 'tabs'.
+src/scenes/settings.ts(846,5): error TS2304: Cannot find name 'selectedOption'.
+src/scenes/settings.ts(854,36): error TS2304: Cannot find name 'currentTab'.
+src/scenes/settings.ts(855,26): error TS2304: Cannot find name 'selectedOption'.
+src/scenes/settings.ts(858,46): error TS2304: Cannot find name 'settings'.
+src/scenes/settings.ts(860,5): error TS2304: Cannot find name 'currentTab'.
+src/scenes/settings.ts(860,19): error TS2304: Cannot find name 'currentTab'.
+src/scenes/settings.ts(860,37): error TS2304: Cannot find name 'tabs'.
+src/scenes/settings.ts(861,5): error TS2304: Cannot find name 'selectedOption'.
+src/scenes/settings.ts(869,36): error TS2304: Cannot find name 'currentTab'.
+src/scenes/settings.ts(871,3): error TS2304: Cannot find name 'selectedOption'.
+src/scenes/settings.ts(871,21): error TS2304: Cannot find name 'selectedOption'.
+src/scenes/settings.ts(877,36): error TS2304: Cannot find name 'currentTab'.
+src/scenes/settings.ts(879,3): error TS2304: Cannot find name 'selectedOption'.
+src/scenes/settings.ts(879,21): error TS2304: Cannot find name 'selectedOption'.
+src/scenes/settings.ts(885,36): error TS2304: Cannot find name 'currentTab'.
+src/scenes/settings.ts(886,26): error TS2304: Cannot find name 'selectedOption'.
+src/scenes/settings.ts(900,37): error TS2304: Cannot find name 'settings'.
+src/scenes/settings.ts(908,22): error TS2304: Cannot find name 'settings'.
